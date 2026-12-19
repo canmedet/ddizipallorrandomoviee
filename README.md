@@ -23,7 +23,7 @@ Kırmızı vurgulu, koyu temalı ve ortalanmış kutu düzenine sahip bir film, 
 
 > [!IMPORTANT]
 > **Bu proje bir uygulama değil, bir arayüz şablonudur.**
-> Backend, veritabanı, kullanıcı hesabı ya da gerçek video yayını içermez. Sayfalardaki tüm içerik kurgusal örnek veridir ve etkileşimler yalnızca arayüzü göstermek amacıyla tarayıcı içinde taklit edilir. Oynatıcı alanı bir yer tutucudur. Kendi projeniz için bir başlangıç noktası olarak kullanılmak üzere hazırlanmıştır.
+> Backend, veritabanı, kullanıcı hesabı ya da gerçek video yayını içermez. Sayfalardaki tüm içerik örnek veridir ve etkileşimler yalnızca arayüzü göstermek amacıyla tarayıcı içinde taklit edilir. Oynatıcı alanı bir yer tutucudur. Kendi projeniz için bir başlangıç noktası olarak kullanılmak üzere hazırlanmıştır.
 
 ## Hakkında
 
@@ -36,7 +36,8 @@ Bu şablon; üst menü, kırmızı duyuru şeridi, türe göre aramalı geniş a
 - Çalışan filtreler: ülke, kategori, yıl aralığı, IMDb puanı, dil; sıralama ve sayfalama
 - Canlı arama önerileri (klavye ile gezinme), sekmeler, sezon seçimi, takip / izledim işaretleri
 - Masaüstü, tablet ve mobil uyumlu düzen (mobilde alt gezinme çubuğu)
-- Kurgusal içerik ve tamamen özgün, üretilmiş örnek görseller
+- Arayüzün nasıl çalışacağını gösteren örnek film, dizi ve anime verisi
+- İki dil: Türkçe (varsayılan) ve İngilizce — footer'daki TR / EN seçici veya `?lang=en` parametresi
 
 Şablonda neler yok:
 
@@ -114,6 +115,7 @@ Proje göreceli yollar kullandığı için GitHub Pages veya herhangi bir statik
 | Renkler ve ölçüler | `css/style.css` başındaki değişkenler (`--red`, `--surface`, `--card`, `--shell`) |
 | Menü öğeleri | `js/app.js` → `header()` ve `mobileNav()` |
 | Sayfa çizimleri ve sayfaya özel davranışlar | `js/app.js` → `R.<sayfa>` |
+| Çeviriler | `js/lang-en.js` (birebir metinler + kalıp kuralları), İngilizce başlık / açıklamalar `js/data.js` sonunda; yeni dil için aynı yapıda `lang-xx.js` ekleyin |
 
 Gerçek bir ürüne dönüştürmek için örnek verinin bir API ile, tarayıcı depolamasının bir backend ile, `.player` alanının da bir `<video>` elemanı veya lisanslı bir oynatıcıyla değiştirilmesi gerekir.
 
@@ -126,11 +128,13 @@ ddizipallorrandomoivee/
 ├── *.html                 Şablon sayfaları (her biri <body data-page="...">)
 ├── css/style.css          Tasarım değişkenleri, bileşenler, responsive kurallar
 ├── js/
-│   ├── data.js            Kurgusal örnek içerik
+│   ├── i18n.js            Hafif çeviri katmanı (TR / EN)
+│   ├── lang-en.js         İngilizce sözlük
+│   ├── data.js            Örnek içerik verisi
 │   └── app.js             İkonlar, ortak bileşenler, sayfa çizimleri
 ├── assets/
 │   ├── logo.svg, favicon.svg
-│   └── img/               Üretilmiş örnek afiş (p-*), geniş görsel (b-*), avatar (a-*, u-*)
+│   └── img/               Örnek afiş (p-*), geniş görsel (b-*), oyuncu (a-*) ve kullanıcı (u-*) görselleri
 └── screenshots/           README görselleri
 ```
 
@@ -144,4 +148,4 @@ Kod [MIT lisansı](LICENSE) ile dağıtılmaktadır.
 
 ## Yasal uyarı
 
-Bu şablon eğitim ve portfolyo amaçlıdır. Tüm içerik adları ve görseller kurgusaldır; gerçek yapımlarla benzerlikler tesadüfidir. Şablon kendi projenizde kullanılacaksa yalnızca yayın hakkına sahip olduğunuz içeriklerin kullanılması gerekir.
+Bu şablon eğitim ve portfolyo amaçlıdır. Örnek olarak kullanılan afiş, görsel ve içerik adları ilgili hak sahiplerine aittir. Şablon kendi projenizde kullanılacaksa bu görsellerin kendi içeriklerinizle değiştirilmesi ve yalnızca yayın hakkına sahip olduğunuz içeriklerin kullanılması gerekir.

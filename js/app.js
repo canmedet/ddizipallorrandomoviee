@@ -7,6 +7,7 @@
   'use strict';
   const D = window.RM_DATA;
   const BRAND = 'RandoMovie';
+  const LANG = (window.I18N && window.I18N.lang) || 'tr';
   const $ = (s, r) => (r || document).querySelector(s);
   const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -96,7 +97,7 @@
   function footer() {
     const tr = topBy(series, 'views').slice(0, 5);
     const nw = movies.slice().sort((a, b) => a.added - b.added).slice(0, 5);
-    return '<div class="foot-bar"><span>' + BRAND + ' tarafından tasarlandı.</span><small>© ' + new Date().getFullYear() + '</small></div>' +
+    return '<div class="foot-bar"><span>' + BRAND + ' tarafından tasarlandı.</span><div class="foot-r"><div class="langsw" data-i18n-skip>' + ['tr', 'en'].map(l => '<button type="button" data-lang="' + l + '"' + (LANG === l ? ' class="on"' : '') + '>' + l.toUpperCase() + '</button>').join('') + '</div><small>© ' + new Date().getFullYear() + '</small></div></div>' +
       '<div class="foot-line"></div>' +
       '<footer class="foot"><div><a class="logo" href="index.html"><img src="assets/logo.svg" alt="' + BRAND + '"></a></div>' +
       '<div class="foot-cols"><div><h5>Trend Diziler</h5><ul>' + tr.map(s => '<li><a href="' + urlOf(s) + '">' + esc(s.title) + '</a></li>').join('') + '</ul></div>' +
@@ -446,6 +447,8 @@
     const main = $('#main');
     (R[page] || R['404'])(main);
     $$('form.search').forEach(wireSearch);
+    document.addEventListener('click', e => { const l = e.target.closest('[data-lang]'); if (l && window.I18N && window.I18N.set) window.I18N.set(l.getAttribute('data-lang')); });
+    if (window.I18N && window.I18N.ready) window.I18N.ready();
   }
   boot();
 })();

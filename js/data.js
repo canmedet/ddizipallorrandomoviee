@@ -1,847 +1,970 @@
 /* ==========================================================================
-   RandoMovie — örnek içerik (tamamen kurgusal). Kendi verinizle değiştirin.
+   RandoMovie — örnek içerik (demo). Kendi verinizle değiştirin.
    Görseller: assets/img/p-<id>.jpg (afiş 2:3) · assets/img/b-<id>.jpg (geniş 16:9)
-   a-<n>.jpg oyuncu · u-<n>.jpg kullanıcı avatarı
+   a-<oyuncu>.jpg oyuncu · u-<n>.jpg kullanıcı avatarı
    ========================================================================== */
 window.RM_DATA = {
  "series": [
   {
-   "id": "gece-vardiyasi",
+   "id": "dahmer",
    "type": "dizi",
-   "title": "Gece Vardiyası",
-   "orig": "Night Shift",
-   "year": 2024,
-   "imdb": 8.1,
+   "title": "Dahmer – Canavar",
+   "orig": "Dahmer – Monster: The Jeffrey Dahmer Story",
+   "year": 2022,
+   "imdb": 7.8,
    "genres": [
     "Suç",
     "Dram",
-    "Gerilim"
+    "Biyografi",
+    "Mini Dizi"
    ],
-   "country": "Türkiye",
-   "lang": "Türkçe",
-   "platform": "Exxen",
+   "country": "ABD",
+   "lang": "İngilizce",
+   "platform": "Netflix",
    "seasons": [
-    8,
-    8,
-    6
+    10
    ],
-   "desc": "İstanbul’un en kalabalık acil servisinde gece vardiyasına başlayan genç bir doktor, her gece kapıdan giren vakaların ardında büyüyen bir suç ağına tanıklık eder.",
+   "desc": "Seri katil Jeffrey Dahmer’ın suçları, kurbanlarının hikâyeleri ve polisin yıllarca görmezden geldiği uyarılar bu dizide anlatılıyor.",
    "cast": [
     [
-     1,
-     "Deniz Aksoy",
-     "Mira Aydın"
+     "evan-peters",
+     "Evan Peters",
+     "Jeffrey Dahmer"
     ],
     [
-     9,
-     "Can Özbek",
-     "Defne Kaya"
+     "richard-jenkins",
+     "Richard Jenkins",
+     "Lionel Dahmer"
     ],
     [
-     19,
-     "Hugo Marchand",
-     "Ali Aydın"
+     "niecy-nash",
+     "Niecy Nash",
+     "Glenda Cleveland"
     ],
     [
-     16,
-     "Nora Lind",
-     "Tolga Kaya"
+     "molly-ringwald",
+     "Molly Ringwald",
+     "Shari Dahmer"
     ]
    ],
-   "views": 662114,
-   "comments": 1,
-   "follow": 4706,
-   "added": 15
+   "views": 541050,
+   "comments": 52,
+   "follow": 5326,
+   "added": 0
   },
   {
-   "id": "sis-adasi",
+   "id": "you",
    "type": "dizi",
-   "title": "Sis Adası",
-   "orig": "Fog Island",
-   "year": 2023,
-   "imdb": 7.6,
+   "title": "You",
+   "orig": "You",
+   "year": 2018,
+   "imdb": 7.7,
    "genres": [
-    "Gizem",
-    "Gerilim"
+    "Suç",
+    "Gerilim",
+    "Romantik"
    ],
-   "country": "Türkiye",
-   "lang": "Türkçe",
-   "platform": "GAİN",
+   "country": "ABD",
+   "lang": "İngilizce",
+   "platform": "Netflix",
    "seasons": [
     10,
     10
    ],
-   "desc": "Kuzey Ege’de haritalarda adı geçmeyen bir adaya tayin edilen polis memuru, adanın her sabah çöken sisin ardında sakladığı eski bir sırla yüzleşir.",
+   "desc": "Takıntılı bir kitapçı, aşık olduğu kadının hayatına sızmak için sosyal medyayı ve tehlikeli yöntemleri kullanır.",
    "cast": [
     [
-     10,
-     "Ece Demirtaş",
-     "Tolga Kaya"
+     "penn-badgley",
+     "Penn Badgley",
+     "Joe Goldberg"
     ],
     [
-     13,
-     "Jonah Pierce",
-     "Lara Er"
+     "victoria-pedretti",
+     "Victoria Pedretti",
+     "Love Quinn"
     ],
     [
-     12,
-     "Melis Akın",
-     "Ali Aydın"
+     "elizabeth-lail",
+     "Elizabeth Lail",
+     "Guinevere Beck"
     ],
     [
-     3,
-     "Kerem Yalçın",
-     "Lara Kaya"
+     "ambyr-childers",
+     "Ambyr Childers",
+     "Candace Stone"
     ]
    ],
-   "views": 236142,
-   "comments": 47,
-   "follow": 1879,
-   "added": 34
+   "views": 583464,
+   "comments": 59,
+   "follow": 2374,
+   "added": 0
   },
   {
-   "id": "kizil-hat",
+   "id": "lastofus",
    "type": "dizi",
-   "title": "Kızıl Hat",
-   "orig": "Red Line",
-   "year": 2025,
-   "imdb": 7.9,
+   "title": "The Last of Us",
+   "orig": "The Last of Us",
+   "year": 2023,
+   "imdb": 8.7,
    "genres": [
-    "Aksiyon",
-    "Suç"
+    "Dram",
+    "Macera",
+    "Bilim-Kurgu"
    ],
    "country": "ABD",
    "lang": "İngilizce",
    "platform": "Max",
    "seasons": [
-    8
+    9,
+    7
    ],
-   "desc": "Emekli bir metro mühendisi, şehrin yer altındaki terk edilmiş hatlarda saklanan bir soygun planını durdurmak için eski ekibini yeniden toplar.",
+   "desc": "Modern uygarlığın çöküşünden yirmi yıl sonra Joel, karantina bölgesinden Ellie’yi kaçırmakla görevlendirilir.",
    "cast": [
     [
-     9,
-     "Can Özbek",
-     "İpek Tan"
+     "pedro-pascal",
+     "Pedro Pascal",
+     "Joel Miller"
     ],
     [
-     10,
-     "Ece Demirtaş",
-     "Asya Tan"
+     "bella-ramsey",
+     "Bella Ramsey",
+     "Ellie"
     ],
     [
-     14,
-     "Clara Weiss",
-     "Emir Kaya"
+     "gabriel-luna",
+     "Gabriel Luna",
+     "Tommy Miller"
     ],
     [
-     12,
-     "Melis Akın",
-     "İpek Aydın"
+     "anna-torv",
+     "Anna Torv",
+     "Tess"
     ]
    ],
-   "views": 97604,
-   "comments": 27,
-   "follow": 720,
+   "views": 626736,
+   "comments": 17,
+   "follow": 8197,
    "added": 1
   },
   {
-   "id": "mavi-yalilar",
+   "id": "eskidefter",
    "type": "dizi",
-   "title": "Mavi Yalılar",
-   "orig": "Blue Mansions",
-   "year": 2022,
-   "imdb": 6.9,
+   "title": "Eski Defter",
+   "orig": "Eski Defter",
+   "year": 2024,
+   "imdb": 7.9,
    "genres": [
     "Dram",
-    "Romantik"
+    "Gizem"
    ],
    "country": "Türkiye",
    "lang": "Türkçe",
-   "platform": "Prime Video",
+   "platform": "Netflix",
    "seasons": [
-    24,
-    22,
-    18
+    8
    ],
-   "desc": "Boğaz’daki iki köklü ailenin çocukları, yıllardır süren bir husumetin gölgesinde birbirlerine aşık olur.",
+   "desc": "İzmir’de babasından kalan sahafı devralan Ela, eski bir defterin sayfalarında ailesinin gizlediği geçmişi keşfeder.",
    "cast": [
     [
-     1,
-     "Deniz Aksoy",
-     "İpek Tan"
+     "ela-yalcin",
+     "Ela Yalçın",
+     "Ela"
     ],
     [
-     4,
-     "Zeynep Arıkan",
-     "Kaan Tan"
+     "cem-ates",
+     "Cem Ateş",
+     "Kerem"
     ],
     [
-     19,
-     "Hugo Marchand",
-     "Mira Kaya"
-    ],
-    [
-     2,
-     "Elif Tunalı",
-     "Ali Aydın"
+     "gonul-er",
+     "Gönül Er",
+     "Nermin Hanım"
     ]
    ],
-   "views": 103223,
-   "comments": 14,
-   "follow": 8479,
-   "added": 38
-  },
-  {
-   "id": "son-sinyal",
-   "type": "dizi",
-   "title": "Son Sinyal",
-   "orig": "Last Signal",
-   "year": 2024,
-   "imdb": 8.4,
-   "genres": [
-    "Bilim-Kurgu",
-    "Gizem",
-    "Dram"
-   ],
-   "country": "İngiltere",
-   "lang": "İngilizce",
-   "platform": "Max",
-   "seasons": [
-    6,
-    6
-   ],
-   "desc": "Kuzey Denizi’ndeki bir radyo istasyonunda çalışan iki teknisyen, otuz yıl önce kaybolan bir gemiden gelen düzenli bir sinyali yakalar.",
-   "cast": [
-    [
-     16,
-     "Nora Lind",
-     "Lara Kaya"
-    ],
-    [
-     10,
-     "Ece Demirtaş",
-     "Defne Tan"
-    ],
-    [
-     13,
-     "Jonah Pierce",
-     "Defne Koç"
-    ],
-    [
-     6,
-     "Selin Karaca",
-     "Defne Kaya"
-    ]
-   ],
-   "views": 35574,
+   "views": 536933,
    "comments": 12,
-   "follow": 7073,
-   "added": 14
+   "follow": 1505,
+   "added": 1
   },
   {
-   "id": "bozkir-yolu",
+   "id": "moneyheist",
    "type": "dizi",
-   "title": "Bozkır Yolu",
-   "orig": "Steppe Road",
-   "year": 2023,
-   "imdb": 7.2,
-   "genres": [
-    "Tarih",
-    "Aksiyon",
-    "Macera"
-   ],
-   "country": "Türkiye",
-   "lang": "Türkçe",
-   "platform": "tabii",
-   "seasons": [
-    13,
-    13
-   ],
-   "desc": "On birinci yüzyılda Anadolu’ya uzanan uzun bir göç yolunda, genç bir bey ailesini ve obasını korumak için zorlu kararlar vermek zorunda kalır.",
-   "cast": [
-    [
-     14,
-     "Clara Weiss",
-     "Asya Kaya"
-    ],
-    [
-     18,
-     "Aiko Sato",
-     "Defne Kaya"
-    ],
-    [
-     2,
-     "Elif Tunalı",
-     "Asya Şahin"
-    ],
-    [
-     12,
-     "Melis Akın",
-     "Defne Er"
-    ]
-   ],
-   "views": 467603,
-   "comments": 17,
-   "follow": 306,
-   "added": 10
-  },
-  {
-   "id": "kod-adi-kuzgun",
-   "type": "dizi",
-   "title": "Kod Adı: Kuzgun",
-   "orig": "Codename: Raven",
-   "year": 2025,
-   "imdb": 7.4,
+   "title": "La Casa de Papel",
+   "orig": "Money Heist",
+   "year": 2017,
+   "imdb": 8.2,
    "genres": [
     "Aksiyon",
+    "Suç",
     "Gerilim"
    ],
-   "country": "Türkiye",
-   "lang": "Türkçe",
-   "platform": "Exxen",
+   "country": "İspanya",
+   "lang": "İspanyolca",
+   "platform": "Netflix",
+   "seasons": [
+    13,
+    9,
+    8
+   ],
+   "desc": "Profesör lakaplı gizemli bir adam, sekiz kişilik bir ekiple İspanya Kraliyet Darphanesi’ni soymak için kusursuz bir plan kurar.",
+   "cast": [
+    [
+     "ursula-corbero",
+     "Úrsula Corberó",
+     "Tokyo"
+    ],
+    [
+     "alvaro-morte",
+     "Álvaro Morte",
+     "Profesör"
+    ],
+    [
+     "itziar-ituno",
+     "Itziar Ituño",
+     "Raquel Murillo"
+    ],
+    [
+     "pedro-alonso",
+     "Pedro Alonso",
+     "Berlin"
+    ]
+   ],
+   "views": 663866,
+   "comments": 13,
+   "follow": 6560,
+   "added": 2
+  },
+  {
+   "id": "nightagent",
+   "type": "dizi",
+   "title": "The Night Agent",
+   "orig": "The Night Agent",
+   "year": 2023,
+   "imdb": 7.5,
+   "genres": [
+    "Aksiyon",
+    "Gerilim",
+    "Suç"
+   ],
+   "country": "ABD",
+   "lang": "İngilizce",
+   "platform": "Netflix",
    "seasons": [
     10
    ],
-   "desc": "Görevi sırasında ölü sanılan bir istihbarat ajanı, kimliğini geri almak için kendi teşkilatına karşı savaşır.",
+   "desc": "Beyaz Saray’ın bodrum katında acil hattı bekleyen FBI ajanı, gece gelen tek bir çağrıyla büyük bir komplonun içine düşer.",
    "cast": [
     [
-     18,
-     "Aiko Sato",
-     "Kaan Tan"
+     "gabriel-basso",
+     "Gabriel Basso",
+     "Peter Sutherland"
     ],
     [
-     10,
-     "Ece Demirtaş",
-     "Mira Şahin"
+     "luciane-buchanan",
+     "Luciane Buchanan",
+     "Rose Larkin"
     ],
     [
-     13,
-     "Jonah Pierce",
-     "Tolga Kaya"
-    ],
-    [
-     4,
-     "Zeynep Arıkan",
-     "Kaan Aydın"
+     "hong-chau",
+     "Hong Chau",
+     "Diane Farr"
     ]
    ],
-   "views": 722432,
-   "comments": 21,
-   "follow": 4752,
-   "added": 9
+   "views": 522277,
+   "comments": 49,
+   "follow": 1121,
+   "added": 2
   },
   {
-   "id": "kucuk-mutfak",
+   "id": "got",
    "type": "dizi",
-   "title": "Küçük Mutfak",
-   "orig": "Tiny Kitchen",
-   "year": 2024,
-   "imdb": 7.8,
+   "title": "Game of Thrones",
+   "orig": "Game of Thrones",
+   "year": 2011,
+   "imdb": 9.2,
    "genres": [
-    "Komedi",
-    "Aile"
+    "Fantastik",
+    "Dram",
+    "Macera"
    ],
-   "country": "Türkiye",
-   "lang": "Türkçe",
-   "platform": "GAİN",
+   "country": "ABD",
+   "lang": "İngilizce",
+   "platform": "Max",
+   "seasons": [
+    10,
+    10,
+    10
+   ],
+   "desc": "Yedi Krallık’ın soylu aileleri Demir Taht için savaşırken, Sur’un ötesinde unutulmuş bir tehdit uyanmaktadır.",
+   "cast": [
+    [
+     "emilia-clarke",
+     "Emilia Clarke",
+     "Daenerys Targaryen"
+    ],
+    [
+     "kit-harington",
+     "Kit Harington",
+     "Jon Snow"
+    ],
+    [
+     "peter-dinklage",
+     "Peter Dinklage",
+     "Tyrion Lannister"
+    ],
+    [
+     "lena-headey",
+     "Lena Headey",
+     "Cersei Lannister"
+    ]
+   ],
+   "views": 726713,
+   "comments": 1,
+   "follow": 8642,
+   "added": 3
+  },
+  {
+   "id": "hotd",
+   "type": "dizi",
+   "title": "House of the Dragon",
+   "orig": "House of the Dragon",
+   "year": 2022,
+   "imdb": 8.3,
+   "genres": [
+    "Fantastik",
+    "Dram",
+    "Aksiyon"
+   ],
+   "country": "ABD",
+   "lang": "İngilizce",
+   "platform": "Max",
+   "seasons": [
+    10,
+    8
+   ],
+   "desc": "Targaryen hanedanı, Demir Taht’ın varisi konusunda ikiye bölünür ve ejderhaların dansı başlar.",
+   "cast": [
+    [
+     "paddy-considine",
+     "Paddy Considine",
+     "I. Viserys"
+    ],
+    [
+     "emma-d-arcy",
+     "Emma D'Arcy",
+     "Rhaenyra Targaryen"
+    ],
+    [
+     "matt-smith",
+     "Matt Smith",
+     "Daemon Targaryen"
+    ],
+    [
+     "olivia-cooke",
+     "Olivia Cooke",
+     "Alicent Hightower"
+    ]
+   ],
+   "views": 611526,
+   "comments": 57,
+   "follow": 8097,
+   "added": 3
+  },
+  {
+   "id": "dark",
+   "type": "dizi",
+   "title": "Dark",
+   "orig": "Dark",
+   "year": 2017,
+   "imdb": 8.7,
+   "genres": [
+    "Bilim-Kurgu",
+    "Gizem",
+    "Gerilim"
+   ],
+   "country": "Almanya",
+   "lang": "Almanca",
+   "platform": "Netflix",
+   "seasons": [
+    10,
+    8,
+    8
+   ],
+   "desc": "Küçük bir Alman kasabasında kaybolan iki çocuk, dört ailenin üç kuşağa yayılan karanlık sırlarını gün yüzüne çıkarır.",
+   "cast": [
+    [
+     "louis-hofmann",
+     "Louis Hofmann",
+     "Jonas Kahnwald"
+    ],
+    [
+     "lisa-vicari",
+     "Lisa Vicari",
+     "Martha Nielsen"
+    ],
+    [
+     "oliver-masucci",
+     "Oliver Masucci",
+     "Ulrich Nielsen"
+    ],
+    [
+     "karoline-eichhorn",
+     "Karoline Eichhorn",
+     "Charlotte Doppler"
+    ]
+   ],
+   "views": 675609,
+   "comments": 14,
+   "follow": 2041,
+   "added": 4
+  },
+  {
+   "id": "billions",
+   "type": "dizi",
+   "title": "Billions",
+   "orig": "Billions",
+   "year": 2016,
+   "imdb": 8.4,
+   "genres": [
+    "Dram"
+   ],
+   "country": "ABD",
+   "lang": "İngilizce",
+   "platform": "Prime Video",
    "seasons": [
     12,
     12
    ],
-   "desc": "Kadıköy’de iflasın eşiğindeki bir esnaf lokantasını devralan üç kardeş, hem ailelerini hem de mahalleyi bir arada tutmaya çalışır.",
+   "desc": "Hırslı bir başsavcı ile milyarder bir fon yöneticisi arasında güç, para ve sadakat üzerine kurulu yüksek riskli bir savaş.",
    "cast": [
     [
-     6,
-     "Selin Karaca",
-     "Kaan Tan"
+     "paul-giamatti",
+     "Paul Giamatti",
+     "Chuck Rhoades"
     ],
     [
-     7,
-     "Burak Erden",
-     "Kaan Koç"
+     "damian-lewis",
+     "Damian Lewis",
+     "Bobby Axelrod"
     ],
     [
-     4,
-     "Zeynep Arıkan",
-     "Emir Tan"
+     "maggie-siff",
+     "Maggie Siff",
+     "Wendy Rhoades"
     ],
     [
-     11,
-     "Hakan Uysal",
-     "Yusuf Er"
+     "asia-kate-dillon",
+     "Asia Kate Dillon",
+     "Taylor Mason"
     ]
    ],
-   "views": 228980,
-   "comments": 48,
-   "follow": 5714,
-   "added": 6
+   "views": 647106,
+   "comments": 12,
+   "follow": 6713,
+   "added": 4
   },
   {
-   "id": "yeralti-sehri",
+   "id": "chernobyl",
    "type": "dizi",
-   "title": "Yeraltı Şehri",
-   "orig": "Underground City",
-   "year": 2021,
-   "imdb": 8.0,
+   "title": "Chernobyl",
+   "orig": "Chernobyl",
+   "year": 2019,
+   "imdb": 9.3,
    "genres": [
-    "Gizem",
-    "Macera",
-    "Fantastik"
+    "Mini Dizi",
+    "Tarih",
+    "Dram"
    ],
-   "country": "Fransa",
-   "lang": "Fransızca",
-   "platform": "Prime Video",
-   "seasons": [
-    8,
-    8,
-    8
-   ],
-   "desc": "Kapadokya’da bir kazı ekibi, binlerce yıl önce terk edilmiş bir yeraltı şehrinin hâlâ birileri tarafından kullanıldığını fark eder.",
-   "cast": [
-    [
-     17,
-     "Kenji Mori",
-     "Tolga Kaya"
-    ],
-    [
-     11,
-     "Hakan Uysal",
-     "Mira Kaya"
-    ],
-    [
-     12,
-     "Melis Akın",
-     "Mira Er"
-    ],
-    [
-     5,
-     "Mert Çınar",
-     "Asya Aydın"
-    ]
-   ],
-   "views": 102389,
-   "comments": 6,
-   "follow": 6081,
-   "added": 22
-  },
-  {
-   "id": "kuzey-isiklari",
-   "type": "dizi",
-   "title": "Kuzey Işıkları",
-   "orig": "Northern Lights",
-   "year": 2023,
-   "imdb": 7.0,
-   "genres": [
-    "Dram",
-    "Romantik"
-   ],
-   "country": "Norveç",
-   "lang": "Norveççe",
+   "country": "İngiltere",
+   "lang": "İngilizce",
    "platform": "Max",
    "seasons": [
-    6,
-    6
+    5
    ],
-   "desc": "Kutup dairesindeki küçük bir kasabaya dönen bir fotoğrafçı, geride bıraktığı hayatla ve ilk aşkıyla yeniden karşılaşır.",
+   "desc": "1986 Çernobil nükleer felaketini ve dünyayı kurtarmak için hayatlarını feda eden insanların hikâyesini anlatıyor.",
    "cast": [
     [
-     16,
-     "Nora Lind",
-     "Asya Er"
+     "jared-harris",
+     "Jared Harris",
+     "Valery Legasov"
     ],
     [
-     15,
-     "Liam Hart",
-     "Kaan Kaya"
+     "stellan-skarsgard",
+     "Stellan Skarsgård",
+     "Boris Shcherbina"
     ],
     [
-     12,
-     "Melis Akın",
-     "Emir Tan"
-    ],
-    [
-     20,
-     "Sofia Ruiz",
-     "Ali Şahin"
+     "emily-watson",
+     "Emily Watson",
+     "Ulana Khomyuk"
     ]
    ],
-   "views": 626270,
-   "comments": 51,
-   "follow": 911,
-   "added": 29
-  },
-  {
-   "id": "avukat-demir",
-   "type": "dizi",
-   "title": "Avukat Demir",
-   "orig": "Counsel Demir",
-   "year": 2025,
-   "imdb": 7.5,
-   "genres": [
-    "Dram",
-    "Suç"
-   ],
-   "country": "Türkiye",
-   "lang": "Türkçe",
-   "platform": "tabii",
-   "seasons": [
-    16
-   ],
-   "desc": "İlkeleri yüzünden büyük bir hukuk bürosundan kovulan bir avukat, kimsenin almak istemediği davaları kabul ederek kendi bürosunu kurar.",
-   "cast": [
-    [
-     1,
-     "Deniz Aksoy",
-     "Asya Aydın"
-    ],
-    [
-     20,
-     "Sofia Ruiz",
-     "Defne Kaya"
-    ],
-    [
-     19,
-     "Hugo Marchand",
-     "Emir Kaya"
-    ],
-    [
-     10,
-     "Ece Demirtaş",
-     "Tolga Şahin"
-    ]
-   ],
-   "views": 557127,
-   "comments": 59,
-   "follow": 6401,
+   "views": 611318,
+   "comments": 23,
+   "follow": 2949,
    "added": 5
   },
   {
-   "id": "kayip-frekans",
+   "id": "blackmirror",
    "type": "dizi",
-   "title": "Kayıp Frekans",
-   "orig": "Lost Frequency",
-   "year": 2022,
-   "imdb": 8.6,
+   "title": "Black Mirror",
+   "orig": "Black Mirror",
+   "year": 2011,
+   "imdb": 8.7,
    "genres": [
     "Bilim-Kurgu",
-    "Gerilim"
+    "Gerilim",
+    "Dram"
+   ],
+   "country": "İngiltere",
+   "lang": "İngilizce",
+   "platform": "Netflix",
+   "seasons": [
+    3,
+    3,
+    4
+   ],
+   "desc": "Her bölümü ayrı bir hikâye anlatan antoloji dizi, teknolojinin insan doğası üzerindeki karanlık etkilerini inceliyor.",
+   "cast": [
+    [
+     "bryce-dallas-howard",
+     "Bryce Dallas Howard",
+     "Lacie"
+    ],
+    [
+     "daniel-kaluuya",
+     "Daniel Kaluuya",
+     "Bing"
+    ],
+    [
+     "mackenzie-davis",
+     "Mackenzie Davis",
+     "Yorkie"
+    ],
+    [
+     "gugu-mbatha-raw",
+     "Gugu Mbatha-Raw",
+     "Kelly"
+    ]
+   ],
+   "views": 597411,
+   "comments": 17,
+   "follow": 2209,
+   "added": 6
+  },
+  {
+   "id": "them",
+   "type": "dizi",
+   "title": "Them",
+   "orig": "Them",
+   "year": 2021,
+   "imdb": 7.3,
+   "genres": [
+    "Korku",
+    "Gerilim",
+    "Dram"
    ],
    "country": "ABD",
    "lang": "İngilizce",
    "platform": "Prime Video",
    "seasons": [
-    10,
-    10,
-    8,
-    8
-   ],
-   "desc": "Bir gece tüm şehirde radyolar aynı anda susar; sessizliğin ardından gelen ilk yayın, ertesi günün haberlerini okumaya başlar.",
-   "cast": [
-    [
-     17,
-     "Kenji Mori",
-     "Asya Şahin"
-    ],
-    [
-     19,
-     "Hugo Marchand",
-     "Tolga Şahin"
-    ],
-    [
-     10,
-     "Ece Demirtaş",
-     "Mira Şahin"
-    ],
-    [
-     8,
-     "Ayşe Gündoğdu",
-     "Tolga Şahin"
-    ]
-   ],
-   "views": 573300,
-   "comments": 53,
-   "follow": 6125,
-   "added": 36
-  },
-  {
-   "id": "sahil-kasabasi",
-   "type": "dizi",
-   "title": "Sahil Kasabası",
-   "orig": "Seaside Town",
-   "year": 2024,
-   "imdb": 6.8,
-   "genres": [
-    "Komedi",
-    "Romantik"
-   ],
-   "country": "Türkiye",
-   "lang": "Türkçe",
-   "platform": "Exxen",
-   "seasons": [
     10
    ],
-   "desc": "İstanbul’daki işini kaybeden bir reklamcı, babaannesinden kalan pansiyonu satmak için gittiği Ege kasabasında beklemediği bir hayata başlar.",
+   "desc": "1950’lerde beyazların yaşadığı bir Los Angeles mahallesine taşınan siyahi bir aile, hem komşularının hem de doğaüstü güçlerin hedefi olur.",
    "cast": [
     [
-     15,
-     "Liam Hart",
-     "Kaan Koç"
+     "deborah-ayorinde",
+     "Deborah Ayorinde",
+     "Livia Emory"
     ],
     [
-     4,
-     "Zeynep Arıkan",
-     "Emir Er"
+     "ashley-thomas",
+     "Ashley Thomas",
+     "Henry Emory"
     ],
     [
-     18,
-     "Aiko Sato",
-     "Tolga Kaya"
-    ],
-    [
-     2,
-     "Elif Tunalı",
-     "Defne Aydın"
+     "alison-pill",
+     "Alison Pill",
+     "Betty Wendell"
     ]
    ],
-   "views": 204721,
-   "comments": 4,
-   "follow": 950,
-   "added": 14
-  },
-  {
-   "id": "demir-yumruk",
-   "type": "dizi",
-   "title": "Demir Yumruk",
-   "orig": "Iron Fist Club",
-   "year": 2023,
-   "imdb": 7.1,
-   "genres": [
-    "Aksiyon",
-    "Dram",
-    "Spor"
-   ],
-   "country": "Güney Kore",
-   "lang": "Korece",
-   "platform": "Max",
-   "seasons": [
-    16
-   ],
-   "desc": "Yasa dışı dövüşlerden men edilen eski bir şampiyon, mahallesindeki gençler için açtığı salonda geçmişinin hesabını vermek zorunda kalır.",
-   "cast": [
-    [
-     13,
-     "Jonah Pierce",
-     "Kaan Aydın"
-    ],
-    [
-     7,
-     "Burak Erden",
-     "Asya Er"
-    ],
-    [
-     9,
-     "Can Özbek",
-     "Asya Tan"
-    ],
-    [
-     2,
-     "Elif Tunalı",
-     "Tolga Tan"
-    ]
-   ],
-   "views": 799296,
-   "comments": 5,
-   "follow": 4014,
+   "views": 509234,
+   "comments": 34,
+   "follow": 2735,
    "added": 6
   },
   {
-   "id": "saray-gunlugu",
+   "id": "crown",
    "type": "dizi",
-   "title": "Saray Günlüğü",
-   "orig": "Palace Diary",
-   "year": 2024,
-   "imdb": 7.7,
+   "title": "The Crown",
+   "orig": "The Crown",
+   "year": 2016,
+   "imdb": 8.6,
    "genres": [
-    "Tarih",
-    "Dram"
-   ],
-   "country": "Türkiye",
-   "lang": "Türkçe",
-   "platform": "tabii",
-   "seasons": [
-    20
-   ],
-   "desc": "On yedinci yüzyıl sarayında bir katibin tuttuğu gizli günlük, iktidar kavgasının hiç anlatılmamış yüzünü gün yüzüne çıkarır.",
-   "cast": [
-    [
-     13,
-     "Jonah Pierce",
-     "Emir Aydın"
-    ],
-    [
-     6,
-     "Selin Karaca",
-     "Defne Er"
-    ],
-    [
-     16,
-     "Nora Lind",
-     "Yusuf Şahin"
-    ],
-    [
-     7,
-     "Burak Erden",
-     "Kaan Koç"
-    ]
-   ],
-   "views": 397284,
-   "comments": 29,
-   "follow": 6177,
-   "added": 10
-  },
-  {
-   "id": "bulut-avcilari",
-   "type": "dizi",
-   "title": "Bulut Avcıları",
-   "orig": "Cloud Hunters",
-   "year": 2025,
-   "imdb": 8.2,
-   "genres": [
-    "Belgesel"
+    "Biyografi",
+    "Dram",
+    "Tarih"
    ],
    "country": "İngiltere",
    "lang": "İngilizce",
-   "platform": "Prime Video",
+   "platform": "Netflix",
    "seasons": [
-    6
+    10,
+    10
    ],
-   "desc": "Dünyanın en uç noktalarında fırtınaları kovalayan bir ekip, iklimin değişen yüzünü belgeliyor.",
+   "desc": "Kraliçe II. Elizabeth’in hükümdarlığı boyunca yaşanan siyasi çekişmeler ve kraliyet ailesinin özel hayatı.",
    "cast": [
     [
-     7,
-     "Burak Erden",
-     "İpek Koç"
+     "claire-foy",
+     "Claire Foy",
+     "II. Elizabeth"
     ],
     [
-     11,
-     "Hakan Uysal",
-     "Kaan Er"
+     "olivia-colman",
+     "Olivia Colman",
+     "II. Elizabeth"
     ],
     [
-     6,
-     "Selin Karaca",
-     "Defne Koç"
+     "matt-smith",
+     "Matt Smith",
+     "Prens Philip"
     ],
     [
-     3,
-     "Kerem Yalçın",
-     "Yusuf Er"
+     "imelda-staunton",
+     "Imelda Staunton",
+     "II. Elizabeth"
     ]
    ],
-   "views": 387363,
+   "views": 639999,
    "comments": 13,
-   "follow": 4574,
-   "added": 4
+   "follow": 2758,
+   "added": 7
   },
   {
-   "id": "gizli-tanik",
+   "id": "1899",
    "type": "dizi",
-   "title": "Gizli Tanık",
-   "orig": "Hidden Witness",
+   "title": "1899",
+   "orig": "1899",
    "year": 2022,
    "imdb": 7.3,
    "genres": [
-    "Suç",
-    "Gizem"
+    "Gizem",
+    "Bilim-Kurgu",
+    "Tarih"
    ],
    "country": "Almanya",
    "lang": "Almanca",
-   "platform": "Max",
+   "platform": "Netflix",
    "seasons": [
-    8,
     8
    ],
-   "desc": "Tanık koruma programındaki bir muhasebeci, yeni kimliğiyle taşındığı kasabada ikinci bir cinayetin tek tanığı olur.",
+   "desc": "Avrupa’dan New York’a giden bir göçmen gemisi, okyanusun ortasında kayıp bir başka gemiyle karşılaşır.",
    "cast": [
     [
-     17,
-     "Kenji Mori",
-     "Defne Koç"
+     "emily-beecham",
+     "Emily Beecham",
+     "Maura Franklin"
     ],
     [
-     3,
-     "Kerem Yalçın",
-     "Asya Aydın"
+     "andreas-pietschmann",
+     "Andreas Pietschmann",
+     "Eyk Larsen"
     ],
     [
-     2,
-     "Elif Tunalı",
-     "Asya Koç"
-    ],
-    [
-     5,
-     "Mert Çınar",
-     "Tolga Aydın"
+     "aneurin-barnard",
+     "Aneurin Barnard",
+     "Daniel Solace"
     ]
    ],
-   "views": 631650,
-   "comments": 10,
-   "follow": 8951,
-   "added": 15
+   "views": 500096,
+   "comments": 34,
+   "follow": 6780,
+   "added": 8
   },
   {
-   "id": "karanlik-orman",
+   "id": "ahs",
    "type": "dizi",
-   "title": "Karanlık Orman",
-   "orig": "Dark Woods",
-   "year": 2024,
-   "imdb": 7.9,
+   "title": "American Horror Story",
+   "orig": "American Horror Story",
+   "year": 2011,
+   "imdb": 8,
    "genres": [
     "Korku",
     "Gizem"
    ],
    "country": "ABD",
    "lang": "İngilizce",
-   "platform": "Prime Video",
+   "platform": "Disney+",
    "seasons": [
-    8,
-    8
+    12,
+    13
    ],
-   "desc": "Orman kenarındaki bir kasabada kaybolan çocukların izini süren şerif, her otuz yılda bir tekrarlanan bir döngüyü fark eder.",
+   "desc": "Her sezonu farklı bir mekân ve hikâyede geçen korku antolojisi.",
    "cast": [
     [
-     8,
-     "Ayşe Gündoğdu",
-     "Lara Er"
+     "sarah-paulson",
+     "Sarah Paulson",
+     "Çeşitli roller"
     ],
     [
-     16,
-     "Nora Lind",
-     "Asya Er"
+     "evan-peters",
+     "Evan Peters",
+     "Çeşitli roller"
     ],
     [
-     17,
-     "Kenji Mori",
-     "Lara Er"
+     "jessica-lange",
+     "Jessica Lange",
+     "Çeşitli roller"
     ],
     [
-     3,
-     "Kerem Yalçın",
-     "Yusuf Er"
+     "lily-rabe",
+     "Lily Rabe",
+     "Çeşitli roller"
     ]
    ],
-   "views": 175473,
-   "comments": 24,
-   "follow": 4622,
-   "added": 40
+   "views": 627109,
+   "comments": 58,
+   "follow": 460,
+   "added": 9
   },
   {
-   "id": "ruzgar-kilici",
+   "id": "ozark",
+   "type": "dizi",
+   "title": "Ozark",
+   "orig": "Ozark",
+   "year": 2017,
+   "imdb": 8.5,
+   "genres": [
+    "Suç",
+    "Dram",
+    "Gerilim"
+   ],
+   "country": "ABD",
+   "lang": "İngilizce",
+   "platform": "Netflix",
+   "seasons": [
+    10,
+    10
+   ],
+   "desc": "Bir finans danışmanı, Meksikalı bir kartel için para aklamak zorunda kalınca ailesini Ozark göllerine taşır.",
+   "cast": [
+    [
+     "jason-bateman",
+     "Jason Bateman",
+     "Marty Byrde"
+    ],
+    [
+     "laura-linney",
+     "Laura Linney",
+     "Wendy Byrde"
+    ],
+    [
+     "julia-garner",
+     "Julia Garner",
+     "Ruth Langmore"
+    ]
+   ],
+   "views": 633581,
+   "comments": 56,
+   "follow": 5323,
+   "added": 10
+  },
+  {
+   "id": "westworld",
+   "type": "dizi",
+   "title": "Westworld",
+   "orig": "Westworld",
+   "year": 2016,
+   "imdb": 8.5,
+   "genres": [
+    "Bilim-Kurgu",
+    "Western",
+    "Gizem"
+   ],
+   "country": "ABD",
+   "lang": "İngilizce",
+   "platform": "Max",
+   "seasons": [
+    10,
+    10
+   ],
+   "desc": "Ziyaretçilerin her arzusunu yerine getiren yapay zekâlı androidlerin yaşadığı vahşi batı temalı bir parkta işler kontrolden çıkar.",
+   "cast": [
+    [
+     "evan-rachel-wood",
+     "Evan Rachel Wood",
+     "Dolores Abernathy"
+    ],
+    [
+     "thandiwe-newton",
+     "Thandiwe Newton",
+     "Maeve Millay"
+    ],
+    [
+     "jeffrey-wright",
+     "Jeffrey Wright",
+     "Bernard Lowe"
+    ],
+    [
+     "ed-harris",
+     "Ed Harris",
+     "Siyahlı Adam"
+    ]
+   ],
+   "views": 634155,
+   "comments": 21,
+   "follow": 8083,
+   "added": 11
+  },
+  {
+   "id": "thestand",
+   "type": "dizi",
+   "title": "The Stand",
+   "orig": "The Stand",
+   "year": 2020,
+   "imdb": 6,
+   "genres": [
+    "Fantastik",
+    "Mini Dizi",
+    "Dram"
+   ],
+   "country": "ABD",
+   "lang": "İngilizce",
+   "platform": "Prime Video",
+   "seasons": [
+    9
+   ],
+   "desc": "Ölümcül bir salgından sağ kalanlar, iyiliğin ve kötülüğün son savaşında taraf seçmek zorunda kalır.",
+   "cast": [
+    [
+     "whoopi-goldberg",
+     "Whoopi Goldberg",
+     "Anne Abagail"
+    ],
+    [
+     "alexander-skarsgard",
+     "Alexander Skarsgård",
+     "Randall Flagg"
+    ],
+    [
+     "james-marsden",
+     "James Marsden",
+     "Stu Redman"
+    ],
+    [
+     "amber-heard",
+     "Amber Heard",
+     "Nadine Cross"
+    ]
+   ],
+   "views": 422459,
+   "comments": 29,
+   "follow": 6795,
+   "added": 12
+  },
+  {
+   "id": "presumed",
+   "type": "dizi",
+   "title": "Masum Sayılır",
+   "orig": "Presumed Innocent",
+   "year": 2024,
+   "imdb": 7.6,
+   "genres": [
+    "Suç",
+    "Dram",
+    "Gizem"
+   ],
+   "country": "ABD",
+   "lang": "İngilizce",
+   "platform": "Apple TV+",
+   "seasons": [
+    8
+   ],
+   "desc": "Bir savcı, meslektaşının vahşice öldürülmesiyle suçlanınca hem ailesini hem kariyerini korumak için mücadele eder.",
+   "cast": [
+    [
+     "jake-gyllenhaal",
+     "Jake Gyllenhaal",
+     "Rusty Sabich"
+    ],
+    [
+     "ruth-negga",
+     "Ruth Negga",
+     "Barbara Sabich"
+    ],
+    [
+     "bill-camp",
+     "Bill Camp",
+     "Raymond Horgan"
+    ],
+    [
+     "peter-sarsgaard",
+     "Peter Sarsgaard",
+     "Tommy Molto"
+    ]
+   ],
+   "views": 518936,
+   "comments": 14,
+   "follow": 5002,
+   "added": 13
+  },
+  {
+   "id": "aot",
    "type": "anime",
-   "title": "Rüzgar Kılıcı",
-   "orig": "Kaze no Tsurugi",
-   "year": 2023,
-   "imdb": 8.3,
+   "title": "Attack on Titan",
+   "orig": "Shingeki no Kyojin",
+   "year": 2013,
+   "imdb": 9.1,
+   "genres": [
+    "Animasyon",
+    "Aksiyon",
+    "Dram",
+    "Fantastik"
+   ],
+   "country": "Japonya",
+   "lang": "Japonca",
+   "platform": "Crunchyroll",
+   "seasons": [
+    25,
+    12,
+    22,
+    28
+   ],
+   "desc": "Devlerin insanlığı yüksek surların ardına hapsettiği bir dünyada genç Eren Yeager, annesini kaybettiği günün ardından devlere karşı savaşmaya ant içer.",
+   "cast": [
+    [
+     "yuki-kaji",
+     "Yuki Kaji",
+     "Eren Yeager (ses)"
+    ],
+    [
+     "yui-ishikawa",
+     "Yui Ishikawa",
+     "Mikasa Ackerman (ses)"
+    ],
+    [
+     "marina-inoue",
+     "Marina Inoue",
+     "Armin Arlert (ses)"
+    ],
+    [
+     "hiroshi-kamiya",
+     "Hiroshi Kamiya",
+     "Levi (ses)"
+    ]
+   ],
+   "views": 456745,
+   "comments": 8,
+   "follow": 6668,
+   "added": 2
+  },
+  {
+   "id": "demonslayer",
+   "type": "anime",
+   "title": "Demon Slayer: Kimetsu no Yaiba",
+   "orig": "Kimetsu no Yaiba",
+   "year": 2019,
+   "imdb": 8.6,
    "genres": [
     "Animasyon",
     "Aksiyon",
@@ -849,1230 +972,1556 @@ window.RM_DATA = {
    ],
    "country": "Japonya",
    "lang": "Japonca",
-   "platform": "Max",
+   "platform": "Netflix",
    "seasons": [
-    12,
-    12
+    26,
+    18,
+    11,
+    8
    ],
-   "desc": "Ailesini kaybeden genç bir kılıç ustası, rüzgarı kontrol edebilen efsanevi bir kılıcın peşine düşer.",
+   "desc": "Ailesi iblisler tarafından katledilen Tanjiro, iblise dönüşen kız kardeşi Nezuko’yu yeniden insan yapmak için iblis avcısı olur.",
    "cast": [
     [
-     4,
-     "Zeynep Arıkan",
-     "Tolga Er"
+     "natsuki-hanae",
+     "Natsuki Hanae",
+     "Tanjiro Kamado (ses)"
     ],
     [
-     11,
-     "Hakan Uysal",
-     "Mira Kaya"
+     "akari-kito",
+     "Akari Kitō",
+     "Nezuko Kamado (ses)"
     ],
     [
-     9,
-     "Can Özbek",
-     "İpek Kaya"
+     "hiro-shimono",
+     "Hiro Shimono",
+     "Zenitsu Agatsuma (ses)"
     ],
     [
-     20,
-     "Sofia Ruiz",
-     "Asya Koç"
+     "yoshitsugu-matsuoka",
+     "Yoshitsugu Matsuoka",
+     "Inosuke Hashibira (ses)"
     ]
    ],
-   "views": 712570,
-   "comments": 14,
-   "follow": 5513,
-   "added": 3
+   "views": 680547,
+   "comments": 22,
+   "follow": 6999,
+   "added": 1
   },
   {
-   "id": "yildiz-okulu",
+   "id": "jjk",
    "type": "anime",
-   "title": "Yıldız Okulu",
-   "orig": "Hoshi Gakuen",
-   "year": 2024,
-   "imdb": 7.6,
+   "title": "Jujutsu Kaisen",
+   "orig": "Jujutsu Kaisen",
+   "year": 2020,
+   "imdb": 8.5,
    "genres": [
     "Animasyon",
-    "Komedi",
-    "Gençlik"
-   ],
-   "country": "Japonya",
-   "lang": "Japonca",
-   "platform": "Prime Video",
-   "seasons": [
-    12
-   ],
-   "desc": "Uzay pilotluğu akademisine son sıradan giren bir öğrenci, sınıfının en tuhaf ekibiyle birlikte okulun kaderini değiştirir.",
-   "cast": [
-    [
-     16,
-     "Nora Lind",
-     "Ali Er"
-    ],
-    [
-     4,
-     "Zeynep Arıkan",
-     "Yusuf Tan"
-    ],
-    [
-     12,
-     "Melis Akın",
-     "Defne Koç"
-    ],
-    [
-     15,
-     "Liam Hart",
-     "İpek Kaya"
-    ]
-   ],
-   "views": 242841,
-   "comments": 2,
-   "follow": 5368,
-   "added": 25
-  },
-  {
-   "id": "demir-dev",
-   "type": "anime",
-   "title": "Demir Dev",
-   "orig": "Tetsu no Kyojin",
-   "year": 2022,
-   "imdb": 8.0,
-   "genres": [
-    "Animasyon",
-    "Bilim-Kurgu",
-    "Aksiyon"
-   ],
-   "country": "Japonya",
-   "lang": "Japonca",
-   "platform": "Max",
-   "seasons": [
-    13,
-    13,
-    12
-   ],
-   "desc": "Hurdalıkta bulduğu dev robotu tamir eden bir tamirci kız, istemeden yüz yıllık bir savaşın ortasında kalır.",
-   "cast": [
-    [
-     5,
-     "Mert Çınar",
-     "Lara Tan"
-    ],
-    [
-     20,
-     "Sofia Ruiz",
-     "Tolga Aydın"
-    ],
-    [
-     4,
-     "Zeynep Arıkan",
-     "Emir Koç"
-    ],
-    [
-     16,
-     "Nora Lind",
-     "İpek Aydın"
-    ]
-   ],
-   "views": 282067,
-   "comments": 13,
-   "follow": 5355,
-   "added": 13
-  },
-  {
-   "id": "ruh-avcisi",
-   "type": "anime",
-   "title": "Ruh Avcısı",
-   "orig": "Tamashii Hunter",
-   "year": 2025,
-   "imdb": 7.8,
-   "genres": [
-    "Animasyon",
+    "Aksiyon",
     "Fantastik",
     "Korku"
    ],
    "country": "Japonya",
    "lang": "Japonca",
-   "platform": "Prime Video",
+   "platform": "Crunchyroll",
    "seasons": [
-    12
+    24,
+    23
    ],
-   "desc": "Ölülerin dünyasıyla bağlantı kurabilen bir lise öğrencisi, şehrinde huzursuz ruhları kendi yöntemleriyle yatıştırır.",
+   "desc": "Lise öğrencisi Yuji Itadori, lanetli bir parmağı yuttuktan sonra güçlü bir lanetin bedenini paylaşır ve büyücüler okuluna katılır.",
    "cast": [
     [
-     2,
-     "Elif Tunalı",
-     "Defne Er"
+     "junya-enoki",
+     "Junya Enoki",
+     "Yuji Itadori (ses)"
     ],
     [
-     14,
-     "Clara Weiss",
-     "Lara Koç"
+     "yuichi-nakamura",
+     "Yuichi Nakamura",
+     "Satoru Gojo (ses)"
     ],
     [
-     3,
-     "Kerem Yalçın",
-     "Tolga Tan"
+     "yuma-uchida",
+     "Yuma Uchida",
+     "Megumi Fushiguro (ses)"
     ],
     [
-     17,
-     "Kenji Mori",
-     "Ali Aydın"
+     "asami-seto",
+     "Asami Seto",
+     "Nobara Kugisaki (ses)"
     ]
    ],
-   "views": 679511,
-   "comments": 25,
-   "follow": 7717,
-   "added": 9
+   "views": 390390,
+   "comments": 15,
+   "follow": 4815,
+   "added": 3
   },
   {
-   "id": "deniz-kizi-krallik",
+   "id": "frieren",
    "type": "anime",
-   "title": "Deniz Krallığı",
-   "orig": "Umi no Oukoku",
-   "year": 2021,
-   "imdb": 7.4,
+   "title": "Frieren: Yolculuğun Sonunda",
+   "orig": "Sousou no Frieren",
+   "year": 2023,
+   "imdb": 8.9,
    "genres": [
     "Animasyon",
     "Macera",
+    "Fantastik",
+    "Dram"
+   ],
+   "country": "Japonya",
+   "lang": "Japonca",
+   "platform": "Crunchyroll",
+   "seasons": [
+    28
+   ],
+   "desc": "İblis Kral’ı yenen kahramanlar grubundaki elf büyücü Frieren, yoldaşlarının ardından insanları tanımak için yeni bir yolculuğa çıkar.",
+   "cast": [
+    [
+     "atsumi-tanezaki",
+     "Atsumi Tanezaki",
+     "Frieren (ses)"
+    ],
+    [
+     "kana-ichinose",
+     "Kana Ichinose",
+     "Fern (ses)"
+    ],
+    [
+     "chiaki-kobayashi",
+     "Chiaki Kobayashi",
+     "Stark (ses)"
+    ],
+    [
+     "nobuhiko-okamoto",
+     "Nobuhiko Okamoto",
+     "Himmel (ses)"
+    ]
+   ],
+   "views": 409808,
+   "comments": 16,
+   "follow": 2299,
+   "added": 0
+  },
+  {
+   "id": "spyfamily",
+   "type": "anime",
+   "title": "Spy x Family",
+   "orig": "Spy x Family",
+   "year": 2022,
+   "imdb": 8.3,
+   "genres": [
+    "Animasyon",
+    "Aksiyon",
+    "Komedi",
     "Aile"
    ],
    "country": "Japonya",
    "lang": "Japonca",
-   "platform": "Max",
+   "platform": "Netflix",
    "seasons": [
-    24
+    25,
+    12
    ],
-   "desc": "Okyanusun derinliklerindeki batık bir krallığın son varisi, yüzeydeki dünyayla barış kurmak için uzun bir yolculuğa çıkar.",
+   "desc": "Bir casus, bir suikastçi ve zihin okuyabilen küçük bir kız; her biri kendi sırrını saklayarak sahte bir aile kurar.",
    "cast": [
     [
-     9,
-     "Can Özbek",
-     "Tolga Tan"
+     "takuya-eguchi",
+     "Takuya Eguchi",
+     "Loid Forger (ses)"
     ],
     [
-     4,
-     "Zeynep Arıkan",
-     "Asya Er"
+     "atsumi-tanezaki",
+     "Atsumi Tanezaki",
+     "Anya Forger (ses)"
     ],
     [
-     14,
-     "Clara Weiss",
-     "Ali Aydın"
-    ],
-    [
-     10,
-     "Ece Demirtaş",
-     "Mira Kaya"
+     "saori-hayami",
+     "Saori Hayami",
+     "Yor Forger (ses)"
     ]
    ],
-   "views": 279142,
-   "comments": 15,
-   "follow": 4504,
-   "added": 37
+   "views": 550633,
+   "comments": 0,
+   "follow": 3053,
+   "added": 4
   },
   {
-   "id": "ates-cemberi",
+   "id": "deathnote",
    "type": "anime",
-   "title": "Ateş Çemberi",
-   "orig": "Honoo no Wa",
-   "year": 2024,
-   "imdb": 8.5,
+   "title": "Death Note",
+   "orig": "Death Note",
+   "year": 2006,
+   "imdb": 8.9,
    "genres": [
     "Animasyon",
-    "Aksiyon",
-    "Spor"
+    "Gizem",
+    "Gerilim",
+    "Suç"
    ],
    "country": "Japonya",
    "lang": "Japonca",
-   "platform": "Prime Video",
+   "platform": "Netflix",
    "seasons": [
-    12,
-    12
+    37
    ],
-   "desc": "Sokak basketbolundan gelen bir çaylak, ülkenin en iddialı lise takımında yerini kanıtlamaya çalışır.",
+   "desc": "İçine adı yazılan herkesi öldüren bir defter bulan lise öğrencisi Light Yagami, dünyayı suçlulardan arındırmaya karar verir; peşinde ise dâhi dedektif L vardır.",
    "cast": [
     [
-     1,
-     "Deniz Aksoy",
-     "Kaan Er"
+     "mamoru-miyano",
+     "Mamoru Miyano",
+     "Light Yagami (ses)"
     ],
     [
-     15,
-     "Liam Hart",
-     "Emir Şahin"
+     "kappei-yamaguchi",
+     "Kappei Yamaguchi",
+     "L (ses)"
     ],
     [
-     13,
-     "Jonah Pierce",
-     "Mira Kaya"
+     "shido-nakamura",
+     "Shidō Nakamura",
+     "Ryuk (ses)"
     ],
     [
-     10,
-     "Ece Demirtaş",
-     "Asya Tan"
+     "aya-hirano",
+     "Aya Hirano",
+     "Misa Amane (ses)"
     ]
    ],
-   "views": 446919,
-   "comments": 37,
-   "follow": 6743,
-   "added": 23
+   "views": 850395,
+   "comments": 44,
+   "follow": 5391,
+   "added": 6
   }
  ],
  "movies": [
   {
-   "id": "son-istasyon",
+   "id": "dune2",
    "type": "film",
-   "title": "Son İstasyon",
-   "orig": "The Last Station",
-   "year": 2025,
-   "imdb": 7.4,
+   "title": "Dune: Çöl Gezegeni Bölüm İki",
+   "orig": "Dune: Part Two",
+   "year": 2024,
+   "imdb": 8.5,
    "genres": [
-    "Gerilim",
+    "Bilim-Kurgu",
+    "Macera",
+    "Aksiyon"
+   ],
+   "country": "ABD",
+   "duration": 166,
+   "dub": true,
+   "sub": true,
+   "desc": "Paul Atreides, ailesine kurulan tuzağın intikamını almak için Chani ve Fremenlerle birlikte çölde yeni bir yol çizer.",
+   "cast": [
+    [
+     "timothee-chalamet",
+     "Timothée Chalamet",
+     "Paul Atreides"
+    ],
+    [
+     "zendaya",
+     "Zendaya",
+     "Chani"
+    ],
+    [
+     "rebecca-ferguson",
+     "Rebecca Ferguson",
+     "Lady Jessica"
+    ],
+    [
+     "austin-butler",
+     "Austin Butler",
+     "Feyd-Rautha"
+    ]
+   ],
+   "views": 295479,
+   "comments": 10,
+   "added": 1
+  },
+  {
+   "id": "oppenheimer",
+   "type": "film",
+   "title": "Oppenheimer",
+   "orig": "Oppenheimer",
+   "year": 2023,
+   "imdb": 8.3,
+   "genres": [
+    "Biyografi",
+    "Dram",
+    "Tarih"
+   ],
+   "country": "ABD",
+   "duration": 180,
+   "dub": true,
+   "sub": true,
+   "desc": "Fizikçi J. Robert Oppenheimer’ın Manhattan Projesi’ndeki yükselişini ve bu buluşun dünyayı nasıl değiştirdiğini anlatıyor.",
+   "cast": [
+    [
+     "cillian-murphy",
+     "Cillian Murphy",
+     "J. Robert Oppenheimer"
+    ],
+    [
+     "emily-blunt",
+     "Emily Blunt",
+     "Kitty Oppenheimer"
+    ],
+    [
+     "robert-downey-jr",
+     "Robert Downey Jr.",
+     "Lewis Strauss"
+    ],
+    [
+     "matt-damon",
+     "Matt Damon",
+     "Leslie Groves"
+    ]
+   ],
+   "views": 274090,
+   "comments": 9,
+   "added": 2
+  },
+  {
+   "id": "romulus",
+   "type": "film",
+   "title": "Alien: Romulus",
+   "orig": "Alien: Romulus",
+   "year": 2024,
+   "imdb": 7.1,
+   "genres": [
+    "Korku",
     "Bilim-Kurgu"
    ],
    "country": "ABD",
-   "duration": 118,
+   "duration": 119,
    "dub": true,
    "sub": true,
-   "desc": "Yörüngedeki son yakıt istasyonunda tek başına çalışan bir teknisyen, gelmemesi gereken bir gemiden yardım çağrısı alır.",
+   "desc": "Terk edilmiş bir uzay istasyonunu yağmalamaya giden genç koloniciler, evrendeki en ölümcül yaşam formuyla yüz yüze gelir.",
    "cast": [
     [
-     13,
-     "Jonah Pierce",
-     "Lara Koç"
+     "cailee-spaeny",
+     "Cailee Spaeny",
+     "Rain Carradine"
     ],
     [
-     12,
-     "Melis Akın",
-     "İpek Şahin"
+     "david-jonsson",
+     "David Jonsson",
+     "Andy"
     ],
     [
-     6,
-     "Selin Karaca",
-     "Defne Koç"
+     "archie-renaux",
+     "Archie Renaux",
+     "Tyler"
     ],
     [
-     10,
-     "Ece Demirtaş",
-     "Yusuf Er"
+     "isabela-merced",
+     "Isabela Merced",
+     "Kay"
     ]
    ],
-   "views": 229141,
-   "comments": 32,
-   "added": 15
+   "views": 229600,
+   "comments": 33,
+   "added": 2
   },
   {
-   "id": "kum-firtinasi",
+   "id": "joker",
    "type": "film",
-   "title": "Kum Fırtınası",
-   "orig": "Sandstorm",
+   "title": "Joker: İkili Delilik",
+   "orig": "Joker: Folie à Deux",
    "year": 2024,
-   "imdb": 6.9,
-   "genres": [
-    "Aksiyon",
-    "Macera"
-   ],
-   "country": "Fas",
-   "duration": 110,
-   "dub": false,
-   "sub": true,
-   "desc": "Çölün ortasında mahsur kalan bir kurtarma ekibi, üç gün sürecek bir fırtınada hem doğayla hem de birbirleriyle mücadele eder.",
-   "cast": [
-    [
-     1,
-     "Deniz Aksoy",
-     "Mira Aydın"
-    ],
-    [
-     6,
-     "Selin Karaca",
-     "İpek Aydın"
-    ],
-    [
-     9,
-     "Can Özbek",
-     "Asya Tan"
-    ],
-    [
-     5,
-     "Mert Çınar",
-     "Kaan Koç"
-    ]
-   ],
-   "views": 98773,
-   "comments": 3,
-   "added": 27
-  },
-  {
-   "id": "ikinci-perde",
-   "type": "film",
-   "title": "İkinci Perde",
-   "orig": "Second Act",
-   "year": 2025,
-   "imdb": 7.8,
+   "imdb": 5.2,
    "genres": [
     "Dram",
-    "Müzik"
+    "Müzik",
+    "Suç"
+   ],
+   "country": "ABD",
+   "duration": 138,
+   "dub": false,
+   "sub": true,
+   "desc": "Arkham’da yargılanmayı bekleyen Arthur Fleck, hayatına giren Lee ile birlikte kendi müziğini bulur.",
+   "cast": [
+    [
+     "joaquin-phoenix",
+     "Joaquin Phoenix",
+     "Arthur Fleck"
+    ],
+    [
+     "lady-gaga",
+     "Lady Gaga",
+     "Lee Quinzel"
+    ],
+    [
+     "brendan-gleeson",
+     "Brendan Gleeson",
+     "Jackie Sullivan"
+    ],
+    [
+     "catherine-keener",
+     "Catherine Keener",
+     "Maryanne Stewart"
+    ]
+   ],
+   "views": 211126,
+   "comments": 40,
+   "added": 3
+  },
+  {
+   "id": "sonvapur",
+   "type": "film",
+   "title": "Son Vapur",
+   "orig": "Son Vapur",
+   "year": 2023,
+   "imdb": 7.4,
+   "genres": [
+    "Dram",
+    "Romantik"
    ],
    "country": "Türkiye",
-   "duration": 124,
-   "dub": false,
-   "sub": true,
-   "desc": "Sahneye yirmi yıl ara veren bir tiyatro oyuncusu, kızının yönettiği oyunda başrolü kabul eder.",
-   "cast": [
-    [
-     15,
-     "Liam Hart",
-     "Mira Koç"
-    ],
-    [
-     1,
-     "Deniz Aksoy",
-     "Tolga Aydın"
-    ],
-    [
-     8,
-     "Ayşe Gündoğdu",
-     "Yusuf Kaya"
-    ],
-    [
-     18,
-     "Aiko Sato",
-     "Ali Koç"
-    ]
-   ],
-   "views": 117156,
-   "comments": 40,
-   "added": 5
-  },
-  {
-   "id": "golge-ajan",
-   "type": "film",
-   "title": "Gölge Ajan",
-   "orig": "Shadow Agent",
-   "year": 2024,
-   "imdb": 6.7,
-   "genres": [
-    "Aksiyon",
-    "Gerilim"
-   ],
-   "country": "İngiltere",
    "duration": 112,
-   "dub": true,
-   "sub": true,
-   "desc": "Kimliği ifşa edilen bir gizli ajan, kendisini avlayan teşkilattan bir adım önde olmak için Avrupa’yı boydan boya geçer.",
-   "cast": [
-    [
-     5,
-     "Mert Çınar",
-     "Lara Şahin"
-    ],
-    [
-     13,
-     "Jonah Pierce",
-     "İpek Koç"
-    ],
-    [
-     8,
-     "Ayşe Gündoğdu",
-     "İpek Şahin"
-    ],
-    [
-     7,
-     "Burak Erden",
-     "Defne Koç"
-    ]
-   ],
-   "views": 816696,
-   "comments": 27,
-   "added": 19
-  },
-  {
-   "id": "cam-kus",
-   "type": "film",
-   "title": "Cam Kuş",
-   "orig": "The Glass Bird",
-   "year": 2023,
-   "imdb": 8.1,
-   "genres": [
-    "Dram",
-    "Fantastik"
-   ],
-   "country": "Fransa",
-   "duration": 101,
    "dub": false,
    "sub": true,
-   "desc": "Cam üflemeci bir babanın kızına yaptığı kuş, bir gece kanatlanarak kızın hiç tanımadığı annesinin izini sürer.",
+   "desc": "Kadıköy’den kalkan son vapurda yıllar sonra karşılaşan iki eski dost, bir gece boyunca geçmişleriyle yüzleşir.",
    "cast": [
     [
-     1,
-     "Deniz Aksoy",
-     "Ali Tan"
+     "hande-yildiz",
+     "Hande Yıldız",
+     "Leyla"
     ],
     [
-     15,
-     "Liam Hart",
-     "Defne Kaya"
+     "kerem-aslan",
+     "Kerem Aslan",
+     "Murat"
     ],
     [
-     2,
-     "Elif Tunalı",
-     "Defne Aydın"
-    ],
-    [
-     9,
-     "Can Özbek",
-     "Mira Aydın"
+     "nur-ersoy",
+     "Nur Ersoy",
+     "Selma"
     ]
    ],
-   "views": 70394,
-   "comments": 24,
-   "added": 19
+   "views": 120914,
+   "comments": 3,
+   "added": 3
   },
   {
-   "id": "dag-evi",
+   "id": "abigail",
    "type": "film",
-   "title": "Dağ Evi",
-   "orig": "The Cabin",
-   "year": 2025,
-   "imdb": 6.4,
+   "title": "Abigail",
+   "orig": "Abigail",
+   "year": 2024,
+   "imdb": 6.5,
    "genres": [
     "Korku",
     "Gerilim"
    ],
    "country": "ABD",
-   "duration": 96,
-   "dub": true,
+   "duration": 109,
+   "dub": false,
    "sub": true,
-   "desc": "Kar fırtınası yüzünden dağ evinde mahsur kalan beş arkadaş, kulübenin önceki sahiplerinin hiç ayrılmadığını fark eder.",
+   "desc": "Bir suç çetesi, zengin bir adamın kızını kaçırır; ama küçük kızın sıradan bir çocuk olmadığını çok geç anlarlar.",
    "cast": [
     [
-     11,
-     "Hakan Uysal",
-     "Kaan Şahin"
+     "melissa-barrera",
+     "Melissa Barrera",
+     "Joey"
     ],
     [
-     17,
-     "Kenji Mori",
-     "Mira Şahin"
+     "dan-stevens",
+     "Dan Stevens",
+     "Frank"
     ],
     [
-     20,
-     "Sofia Ruiz",
-     "Emir Koç"
+     "alisha-weir",
+     "Alisha Weir",
+     "Abigail"
     ],
     [
-     13,
-     "Jonah Pierce",
-     "Tolga Aydın"
+     "kathryn-newton",
+     "Kathryn Newton",
+     "Sammy"
     ]
    ],
-   "views": 484541,
-   "comments": 16,
-   "added": 17
+   "views": 116847,
+   "comments": 9,
+   "added": 4
   },
   {
-   "id": "yuzuncu-tur",
+   "id": "quietplace",
    "type": "film",
-   "title": "Yüzüncü Tur",
-   "orig": "Lap 100",
-   "year": 2024,
+   "title": "Sessiz Bir Yer 2",
+   "orig": "A Quiet Place Part II",
+   "year": 2020,
    "imdb": 7.2,
    "genres": [
-    "Spor",
-    "Dram"
-   ],
-   "country": "İtalya",
-   "duration": 128,
-   "dub": true,
-   "sub": true,
-   "desc": "Emekliliğinin arifesindeki bir yarış pilotu, kariyerinin son yarışında genç rakibiyle unutulmaz bir mücadeleye girer.",
-   "cast": [
-    [
-     6,
-     "Selin Karaca",
-     "Yusuf Er"
-    ],
-    [
-     12,
-     "Melis Akın",
-     "Defne Koç"
-    ],
-    [
-     2,
-     "Elif Tunalı",
-     "Emir Şahin"
-    ],
-    [
-     3,
-     "Kerem Yalçın",
-     "Asya Er"
-    ]
-   ],
-   "views": 886965,
-   "comments": 0,
-   "added": 21
-  },
-  {
-   "id": "kayip-mektup",
-   "type": "film",
-   "title": "Kayıp Mektup",
-   "orig": "The Lost Letter",
-   "year": 2022,
-   "imdb": 7.6,
-   "genres": [
-    "Romantik",
-    "Dram"
-   ],
-   "country": "Türkiye",
-   "duration": 107,
-   "dub": false,
-   "sub": true,
-   "desc": "Eski bir postanenin deposunda elli yıl önce gönderilmemiş bir mektup bulan genç bir kadın, alıcısını aramaya koyulur.",
-   "cast": [
-    [
-     9,
-     "Can Özbek",
-     "Emir Şahin"
-    ],
-    [
-     14,
-     "Clara Weiss",
-     "Defne Kaya"
-    ],
-    [
-     5,
-     "Mert Çınar",
-     "Mira Kaya"
-    ],
-    [
-     12,
-     "Melis Akın",
-     "Yusuf Er"
-    ]
-   ],
-   "views": 743117,
-   "comments": 34,
-   "added": 24
-  },
-  {
-   "id": "mars-koloni",
-   "type": "film",
-   "title": "Mars Kolonisi",
-   "orig": "Colony One",
-   "year": 2025,
-   "imdb": 7.0,
-   "genres": [
-    "Bilim-Kurgu",
-    "Macera"
+    "Korku",
+    "Gerilim",
+    "Bilim-Kurgu"
    ],
    "country": "ABD",
-   "duration": 135,
+   "duration": 97,
    "dub": true,
    "sub": true,
-   "desc": "Mars’taki ilk koloninin iletişimi kesilince, Dünya’dan gönderilen küçük bir ekip koloninin neden sustuğunu öğrenmek zorundadır.",
+   "desc": "Abbott ailesi evlerinin sınırlarının ötesine geçmek zorunda kalır ve sessizlikte gizlenen tek tehlikenin yaratıklar olmadığını öğrenir.",
    "cast": [
     [
-     16,
-     "Nora Lind",
-     "İpek Tan"
+     "emily-blunt",
+     "Emily Blunt",
+     "Evelyn Abbott"
     ],
     [
-     3,
-     "Kerem Yalçın",
-     "Kaan Koç"
+     "cillian-murphy",
+     "Cillian Murphy",
+     "Emmett"
     ],
     [
-     17,
-     "Kenji Mori",
-     "Defne Aydın"
+     "millicent-simmonds",
+     "Millicent Simmonds",
+     "Regan Abbott"
     ],
     [
-     5,
-     "Mert Çınar",
-     "İpek Er"
+     "noah-jupe",
+     "Noah Jupe",
+     "Marcus Abbott"
     ]
    ],
-   "views": 278787,
-   "comments": 21,
-   "added": 3
+   "views": 157019,
+   "comments": 15,
+   "added": 5
   },
   {
-   "id": "cocukluk-yazi",
+   "id": "kayipkasaba",
    "type": "film",
-   "title": "Çocukluk Yazı",
-   "orig": "That Summer",
-   "year": 2023,
-   "imdb": 7.9,
-   "genres": [
-    "Aile",
-    "Komedi",
-    "Dram"
-   ],
-   "country": "Türkiye",
-   "duration": 99,
-   "dub": false,
-   "sub": true,
-   "desc": "Doksanların sonunda bir Ege köyünde geçen yaz tatili, dört çocuğun hayatını sonsuza kadar değiştirir.",
-   "cast": [
-    [
-     7,
-     "Burak Erden",
-     "Yusuf Şahin"
-    ],
-    [
-     12,
-     "Melis Akın",
-     "Ali Tan"
-    ],
-    [
-     16,
-     "Nora Lind",
-     "Lara Kaya"
-    ],
-    [
-     14,
-     "Clara Weiss",
-     "Yusuf Er"
-    ]
-   ],
-   "views": 305445,
-   "comments": 10,
-   "added": 14
-  },
-  {
-   "id": "gece-yarisi-ekspresi",
-   "type": "film",
-   "title": "Gece Yarısı Ekspresi",
-   "orig": "Midnight Express Line",
-   "year": 2024,
+   "title": "Kayıp Kasaba",
+   "orig": "Kayıp Kasaba",
+   "year": 2022,
    "imdb": 6.8,
    "genres": [
     "Gizem",
-    "Suç"
-   ],
-   "country": "Almanya",
-   "duration": 115,
-   "dub": true,
-   "sub": true,
-   "desc": "Viyana’dan İstanbul’a giden bir gece treninde işlenen cinayeti, emekli bir dedektif tren sabaha varmadan çözmelidir.",
-   "cast": [
-    [
-     1,
-     "Deniz Aksoy",
-     "Defne Er"
-    ],
-    [
-     8,
-     "Ayşe Gündoğdu",
-     "Emir Şahin"
-    ],
-    [
-     14,
-     "Clara Weiss",
-     "Tolga Kaya"
-    ],
-    [
-     3,
-     "Kerem Yalçın",
-     "Yusuf Şahin"
-    ]
-   ],
-   "views": 8976,
-   "comments": 16,
-   "added": 16
-  },
-  {
-   "id": "kurt-vadisi-sessiz",
-   "type": "film",
-   "title": "Sessiz Vadi",
-   "orig": "Silent Valley",
-   "year": 2022,
-   "imdb": 7.3,
-   "genres": [
-    "Western",
-    "Dram"
-   ],
-   "country": "ABD",
-   "duration": 121,
-   "dub": true,
-   "sub": true,
-   "desc": "Kasabasına dönen eski bir şerif yardımcısı, vadiyi ele geçiren bir maden şirketine karşı kasaba halkını örgütler.",
-   "cast": [
-    [
-     20,
-     "Sofia Ruiz",
-     "Mira Koç"
-    ],
-    [
-     13,
-     "Jonah Pierce",
-     "İpek Koç"
-    ],
-    [
-     3,
-     "Kerem Yalçın",
-     "Asya Kaya"
-    ],
-    [
-     15,
-     "Liam Hart",
-     "Lara Aydın"
-    ]
-   ],
-   "views": 785182,
-   "comments": 32,
-   "added": 29
-  },
-  {
-   "id": "derin-mavi",
-   "type": "film",
-   "title": "Derin Mavi",
-   "orig": "Deep Blue",
-   "year": 2025,
-   "imdb": 7.1,
-   "genres": [
-    "Macera",
     "Gerilim"
    ],
-   "country": "Avustralya",
-   "duration": 104,
-   "dub": true,
-   "sub": true,
-   "desc": "Mercan resiflerinde araştırma yapan bir dalgıç ekibi, sonar kayıtlarında açıklanamayan dev bir gölge tespit eder.",
-   "cast": [
-    [
-     5,
-     "Mert Çınar",
-     "Emir Tan"
-    ],
-    [
-     7,
-     "Burak Erden",
-     "Kaan Er"
-    ],
-    [
-     4,
-     "Zeynep Arıkan",
-     "Mira Şahin"
-    ],
-    [
-     19,
-     "Hugo Marchand",
-     "Tolga Koç"
-    ]
-   ],
-   "views": 113891,
-   "comments": 40,
-   "added": 9
-  },
-  {
-   "id": "beyaz-sayfa",
-   "type": "film",
-   "title": "Beyaz Sayfa",
-   "orig": "Blank Page",
-   "year": 2024,
-   "imdb": 6.6,
-   "genres": [
-    "Komedi",
-    "Romantik"
-   ],
    "country": "Türkiye",
-   "duration": 98,
+   "duration": 104,
    "dub": false,
    "sub": true,
-   "desc": "Yazamayan bir romancı ile ona hayalet yazarlık yapmak isteyen bir öğrenci, aynı kitap üzerinde istemeden yarışa girer.",
+   "desc": "Bir gece yolunu kaybeden genç gazeteci, haritalarda yer almayan bir kasabada kimsenin konuşmak istemediği bir sırra ulaşır.",
    "cast": [
     [
-     14,
-     "Clara Weiss",
-     "Tolga Tan"
+     "zeynep-arda",
+     "Zeynep Arda",
+     "Elif"
     ],
     [
-     15,
-     "Liam Hart",
-     "Emir Kaya"
+     "baris-tuna",
+     "Barış Tuna",
+     "Komiser Halil"
     ],
     [
-     3,
-     "Kerem Yalçın",
-     "Yusuf Şahin"
-    ],
-    [
-     6,
-     "Selin Karaca",
-     "Emir Aydın"
+     "melek-sari",
+     "Melek Sarı",
+     "Nazmiye"
     ]
    ],
-   "views": 866654,
-   "comments": 32,
-   "added": 19
+   "views": 91507,
+   "comments": 4,
+   "added": 5
   },
   {
-   "id": "kizil-ay",
+   "id": "it2",
    "type": "film",
-   "title": "Kızıl Ay",
-   "orig": "Blood Moon",
-   "year": 2023,
+   "title": "O: İkinci Bölüm",
+   "orig": "It Chapter Two",
+   "year": 2019,
    "imdb": 6.5,
    "genres": [
     "Korku",
     "Fantastik"
    ],
-   "country": "İspanya",
-   "duration": 102,
+   "country": "ABD",
+   "duration": 169,
    "dub": true,
    "sub": true,
-   "desc": "Yüz yılda bir görülen kızıl ay gecesinde küçük bir köyün sakinleri, eski bir lanetin geri döndüğüne inanmaya başlar.",
+   "desc": "Kaybedenler Kulübü, verdikleri sözü tutmak ve Pennywise’la son kez yüzleşmek için 27 yıl sonra Derry’ye döner.",
    "cast": [
     [
-     15,
-     "Liam Hart",
-     "Yusuf Aydın"
+     "james-mcavoy",
+     "James McAvoy",
+     "Bill Denbrough"
     ],
     [
-     7,
-     "Burak Erden",
-     "Lara Er"
+     "jessica-chastain",
+     "Jessica Chastain",
+     "Beverly Marsh"
     ],
     [
-     16,
-     "Nora Lind",
-     "Lara Şahin"
+     "bill-hader",
+     "Bill Hader",
+     "Richie Tozier"
     ],
     [
-     19,
-     "Hugo Marchand",
-     "Defne Tan"
+     "bill-skarsgard",
+     "Bill Skarsgård",
+     "Pennywise"
     ]
    ],
-   "views": 208156,
-   "comments": 23,
-   "added": 24
+   "views": 143732,
+   "comments": 3,
+   "added": 6
   },
   {
-   "id": "zirve",
+   "id": "split",
    "type": "film",
-   "title": "Zirve",
-   "orig": "The Summit",
-   "year": 2025,
-   "imdb": 8.0,
-   "genres": [
-    "Macera",
-    "Biyografi"
-   ],
-   "country": "Nepal",
-   "duration": 131,
-   "dub": true,
-   "sub": true,
-   "desc": "Kardeşini kaybettiği dağa yirmi yıl sonra dönen bir dağcı, ona verdiği sözü tutmak için son tırmanışına çıkar.",
-   "cast": [
-    [
-     17,
-     "Kenji Mori",
-     "Defne Koç"
-    ],
-    [
-     16,
-     "Nora Lind",
-     "Yusuf Tan"
-    ],
-    [
-     11,
-     "Hakan Uysal",
-     "Mira Kaya"
-    ],
-    [
-     18,
-     "Aiko Sato",
-     "Kaan Koç"
-    ]
-   ],
-   "views": 170552,
-   "comments": 33,
-   "added": 29
-  },
-  {
-   "id": "bilinmeyen-numara",
-   "type": "film",
-   "title": "Bilinmeyen Numara",
-   "orig": "Unknown Caller",
-   "year": 2024,
-   "imdb": 6.3,
+   "title": "Parçalanmış",
+   "orig": "Split",
+   "year": 2016,
+   "imdb": 7.3,
    "genres": [
     "Gerilim",
-    "Suç"
-   ],
-   "country": "Kore",
-   "duration": 94,
-   "dub": true,
-   "sub": true,
-   "desc": "Bir çağrı merkezi çalışanı, hattın öbür ucunda canlı yayında rehin tutulan birinin sesini duyar.",
-   "cast": [
-    [
-     7,
-     "Burak Erden",
-     "Tolga Şahin"
-    ],
-    [
-     3,
-     "Kerem Yalçın",
-     "Emir Kaya"
-    ],
-    [
-     15,
-     "Liam Hart",
-     "Yusuf Tan"
-    ],
-    [
-     19,
-     "Hugo Marchand",
-     "Emir Tan"
-    ]
-   ],
-   "views": 5613,
-   "comments": 20,
-   "added": 15
-  },
-  {
-   "id": "gokdelen",
-   "type": "film",
-   "title": "Gökdelen",
-   "orig": "Skyline",
-   "year": 2022,
-   "imdb": 7.0,
-   "genres": [
-    "Aksiyon",
-    "Dram"
+    "Korku"
    ],
    "country": "ABD",
    "duration": 117,
    "dub": true,
    "sub": true,
-   "desc": "Şehrin en yüksek binasında mahsur kalan bir cam silme işçisi, yüz katın üzerinde yaşanan bir rehine krizinin tek umudu olur.",
+   "desc": "Yirmi üç farklı kişiliği olan bir adam üç genç kızı kaçırır ve içindeki yirmi dördüncü kişilik uyanmak üzeredir.",
    "cast": [
     [
-     14,
-     "Clara Weiss",
-     "İpek Kaya"
+     "james-mcavoy",
+     "James McAvoy",
+     "Kevin Wendell Crumb"
     ],
     [
-     15,
-     "Liam Hart",
-     "Ali Koç"
+     "anya-taylor-joy",
+     "Anya Taylor-Joy",
+     "Casey Cooke"
     ],
     [
-     3,
-     "Kerem Yalçın",
-     "Mira Tan"
+     "betty-buckley",
+     "Betty Buckley",
+     "Dr. Karen Fletcher"
     ],
     [
-     7,
-     "Burak Erden",
-     "Defne Er"
+     "haley-lu-richardson",
+     "Haley Lu Richardson",
+     "Claire"
     ]
    ],
-   "views": 24114,
-   "comments": 23,
-   "added": 28
+   "views": 151424,
+   "comments": 20,
+   "added": 7
+  },
+  {
+   "id": "oldboy",
+   "type": "film",
+   "title": "İhtiyar Delikanlı",
+   "orig": "Oldboy",
+   "year": 2003,
+   "imdb": 8.3,
+   "genres": [
+    "Gizem",
+    "Gerilim",
+    "Dram"
+   ],
+   "country": "Güney Kore",
+   "duration": 120,
+   "dub": false,
+   "sub": true,
+   "desc": "On beş yıl boyunca nedenini bilmeden hapsedilen bir adam serbest kaldığında, kendisini buna mahkûm edeni bulmak için beş günü vardır.",
+   "cast": [
+    [
+     "choi-min-sik",
+     "Choi Min-sik",
+     "Oh Dae-su"
+    ],
+    [
+     "yoo-ji-tae",
+     "Yoo Ji-tae",
+     "Lee Woo-jin"
+    ],
+    [
+     "kang-hye-jung",
+     "Kang Hye-jung",
+     "Mi-do"
+    ]
+   ],
+   "views": 108703,
+   "comments": 14,
+   "added": 8
+  },
+  {
+   "id": "killbill",
+   "type": "film",
+   "title": "Kill Bill: Vol. 1",
+   "orig": "Kill Bill: Vol. 1",
+   "year": 2003,
+   "imdb": 8.2,
+   "genres": [
+    "Aksiyon",
+    "Suç"
+   ],
+   "country": "ABD",
+   "duration": 111,
+   "dub": true,
+   "sub": true,
+   "desc": "Düğün gününde vurulup komaya giren Gelin, uyandığında kendisine bunu yapanlardan tek tek hesap sormaya başlar.",
+   "cast": [
+    [
+     "uma-thurman",
+     "Uma Thurman",
+     "Gelin"
+    ],
+    [
+     "lucy-liu",
+     "Lucy Liu",
+     "O-Ren Ishii"
+    ],
+    [
+     "vivica-a-fox",
+     "Vivica A. Fox",
+     "Vernita Green"
+    ],
+    [
+     "daryl-hannah",
+     "Daryl Hannah",
+     "Elle Driver"
+    ]
+   ],
+   "views": 134944,
+   "comments": 29,
+   "added": 9
+  },
+  {
+   "id": "dunkirk",
+   "type": "film",
+   "title": "Dunkirk",
+   "orig": "Dunkirk",
+   "year": 2017,
+   "imdb": 7.8,
+   "genres": [
+    "Savaş",
+    "Tarih",
+    "Aksiyon"
+   ],
+   "country": "İngiltere",
+   "duration": 106,
+   "dub": true,
+   "sub": true,
+   "desc": "İkinci Dünya Savaşı’nda Dunkirk sahiline sıkışan müttefik askerlerin karada, denizde ve havada verdiği hayatta kalma mücadelesi.",
+   "cast": [
+    [
+     "fionn-whitehead",
+     "Fionn Whitehead",
+     "Tommy"
+    ],
+    [
+     "tom-hardy",
+     "Tom Hardy",
+     "Farrier"
+    ],
+    [
+     "mark-rylance",
+     "Mark Rylance",
+     "Mr. Dawson"
+    ],
+    [
+     "kenneth-branagh",
+     "Kenneth Branagh",
+     "Komutan Bolton"
+    ]
+   ],
+   "views": 126391,
+   "comments": 33,
+   "added": 10
+  },
+  {
+   "id": "her",
+   "type": "film",
+   "title": "Her",
+   "orig": "Her",
+   "year": 2013,
+   "imdb": 8,
+   "genres": [
+    "Romantik",
+    "Dram",
+    "Bilim-Kurgu"
+   ],
+   "country": "ABD",
+   "duration": 126,
+   "dub": false,
+   "sub": true,
+   "desc": "Yalnız bir yazar, ihtiyaçlarını anlayan akıllı bir işletim sistemiyle beklenmedik bir ilişkiye başlar.",
+   "cast": [
+    [
+     "joaquin-phoenix",
+     "Joaquin Phoenix",
+     "Theodore Twombly"
+    ],
+    [
+     "scarlett-johansson",
+     "Scarlett Johansson",
+     "Samantha (ses)"
+    ],
+    [
+     "amy-adams",
+     "Amy Adams",
+     "Amy"
+    ],
+    [
+     "rooney-mara",
+     "Rooney Mara",
+     "Catherine"
+    ]
+   ],
+   "views": 90324,
+   "comments": 22,
+   "added": 11
+  },
+  {
+   "id": "bozkir",
+   "type": "film",
+   "title": "Bozkırda Bir Yaz",
+   "orig": "Bozkırda Bir Yaz",
+   "year": 2024,
+   "imdb": 7.1,
+   "genres": [
+    "Komedi",
+    "Aile"
+   ],
+   "country": "Türkiye",
+   "duration": 98,
+   "dub": false,
+   "sub": true,
+   "desc": "Şehirden köye sürgün edilen inatçı bir çocuk, dedesiyle geçirdiği bir yaz boyunca hayatın başka bir ritmini keşfeder.",
+   "cast": [
+    [
+     "ahmet-tekin",
+     "Ahmet Tekin",
+     "Dede Hasan"
+    ],
+    [
+     "ege-kilic",
+     "Ege Kılıç",
+     "Deniz"
+    ],
+    [
+     "sevgi-ucar",
+     "Sevgi Uçar",
+     "Anne"
+    ]
+   ],
+   "views": 83208,
+   "comments": 21,
+   "added": 12
+  },
+  {
+   "id": "imitation",
+   "type": "film",
+   "title": "Enigma",
+   "orig": "The Imitation Game",
+   "year": 2014,
+   "imdb": 8,
+   "genres": [
+    "Biyografi",
+    "Dram",
+    "Gerilim"
+   ],
+   "country": "İngiltere",
+   "duration": 114,
+   "dub": true,
+   "sub": true,
+   "desc": "Matematikçi Alan Turing ve ekibi, İkinci Dünya Savaşı’nın seyrini değiştirecek Enigma şifresini çözmek için zamana karşı yarışır.",
+   "cast": [
+    [
+     "benedict-cumberbatch",
+     "Benedict Cumberbatch",
+     "Alan Turing"
+    ],
+    [
+     "keira-knightley",
+     "Keira Knightley",
+     "Joan Clarke"
+    ],
+    [
+     "matthew-goode",
+     "Matthew Goode",
+     "Hugh Alexander"
+    ],
+    [
+     "mark-strong",
+     "Mark Strong",
+     "Stewart Menzies"
+    ]
+   ],
+   "views": 100315,
+   "comments": 36,
+   "added": 13
+  },
+  {
+   "id": "moon",
+   "type": "film",
+   "title": "Moon",
+   "orig": "Moon",
+   "year": 2009,
+   "imdb": 7.8,
+   "genres": [
+    "Bilim-Kurgu",
+    "Dram",
+    "Gizem"
+   ],
+   "country": "İngiltere",
+   "duration": 97,
+   "dub": false,
+   "sub": true,
+   "desc": "Ay’daki maden üssünde üç yıllık görevinin sonuna yaklaşan Sam, eve dönmeden hemen önce şaşırtıcı bir keşif yapar.",
+   "cast": [
+    [
+     "sam-rockwell",
+     "Sam Rockwell",
+     "Sam Bell"
+    ],
+    [
+     "dominique-mcelligott",
+     "Dominique McElligott",
+     "Tess Bell"
+    ],
+    [
+     "kaya-scodelario",
+     "Kaya Scodelario",
+     "Eve Bell"
+    ],
+    [
+     "matt-berry",
+     "Matt Berry",
+     "Overmeyers"
+    ]
+   ],
+   "views": 66016,
+   "comments": 11,
+   "added": 14
+  },
+  {
+   "id": "enemy",
+   "type": "film",
+   "title": "Düşman",
+   "orig": "Enemy",
+   "year": 2013,
+   "imdb": 6.9,
+   "genres": [
+    "Gizem",
+    "Gerilim"
+   ],
+   "country": "Kanada",
+   "duration": 91,
+   "dub": false,
+   "sub": true,
+   "desc": "Sıradan bir tarih öğretmeni, izlediği bir filmde kendisinin birebir aynısı olan bir oyuncu fark eder.",
+   "cast": [
+    [
+     "jake-gyllenhaal",
+     "Jake Gyllenhaal",
+     "Adam / Anthony"
+    ],
+    [
+     "melanie-laurent",
+     "Mélanie Laurent",
+     "Mary"
+    ],
+    [
+     "sarah-gadon",
+     "Sarah Gadon",
+     "Helen"
+    ],
+    [
+     "isabella-rossellini",
+     "Isabella Rossellini",
+     "Anne"
+    ]
+   ],
+   "views": 59521,
+   "comments": 28,
+   "added": 15
+  },
+  {
+   "id": "elephant",
+   "type": "film",
+   "title": "Elephant Song",
+   "orig": "Elephant Song",
+   "year": 2014,
+   "imdb": 6.7,
+   "genres": [
+    "Dram",
+    "Gizem"
+   ],
+   "country": "Kanada",
+   "duration": 100,
+   "dub": false,
+   "sub": true,
+   "desc": "Bir psikiyatri hastanesinde kaybolan doktorun izini sürmek isteyen yönetici, zeki ve manipülatif bir hastayla zihin oyununa girer.",
+   "cast": [
+    [
+     "xavier-dolan",
+     "Xavier Dolan",
+     "Michael Aleen"
+    ],
+    [
+     "bruce-greenwood",
+     "Bruce Greenwood",
+     "Dr. Toby Green"
+    ],
+    [
+     "catherine-keener",
+     "Catherine Keener",
+     "Susan Peterson"
+    ],
+    [
+     "carrie-anne-moss",
+     "Carrie-Anne Moss",
+     "Olivia Templeton"
+    ]
+   ],
+   "views": 39094,
+   "comments": 10,
+   "added": 16
+  },
+  {
+   "id": "musaranas",
+   "type": "film",
+   "title": "Musarañas",
+   "orig": "Musarañas",
+   "year": 2014,
+   "imdb": 6.2,
+   "genres": [
+    "Korku",
+    "Gerilim"
+   ],
+   "country": "İspanya",
+   "duration": 90,
+   "dub": false,
+   "sub": true,
+   "desc": "Agorafobik bir kadının yıllardır kimseye açılmayan evine yaralı bir komşu girdiğinde karanlık bir hikâye başlar.",
+   "cast": [
+    [
+     "macarena-gomez",
+     "Macarena Gómez",
+     "Montse"
+    ],
+    [
+     "nadia-de-santiago",
+     "Nadia de Santiago",
+     "Ángela"
+    ],
+    [
+     "hugo-silva",
+     "Hugo Silva",
+     "Carlos"
+    ],
+    [
+     "luis-tosar",
+     "Luis Tosar",
+     "Baba"
+    ]
+   ],
+   "views": 34120,
+   "comments": 36,
+   "added": 17
+  },
+  {
+   "id": "eye",
+   "type": "film",
+   "title": "Göz",
+   "orig": "The Eye",
+   "year": 2008,
+   "imdb": 5.4,
+   "genres": [
+    "Korku",
+    "Gizem"
+   ],
+   "country": "ABD",
+   "duration": 98,
+   "dub": true,
+   "sub": true,
+   "desc": "Kornea nakliyle yeniden görmeye başlayan genç kemancı, başkalarının göremediği şeyleri görmeye başlar.",
+   "cast": [
+    [
+     "jessica-alba",
+     "Jessica Alba",
+     "Sydney Wells"
+    ],
+    [
+     "alessandro-nivola",
+     "Alessandro Nivola",
+     "Dr. Paul Faulkner"
+    ],
+    [
+     "parker-posey",
+     "Parker Posey",
+     "Helen Wells"
+    ]
+   ],
+   "views": 46455,
+   "comments": 38,
+   "added": 18
+  },
+  {
+   "id": "thelma",
+   "type": "film",
+   "title": "Thelma",
+   "orig": "Thelma",
+   "year": 2017,
+   "imdb": 7,
+   "genres": [
+    "Dram",
+    "Gizem",
+    "Romantik"
+   ],
+   "country": "Norveç",
+   "duration": 116,
+   "dub": false,
+   "sub": true,
+   "desc": "Oslo’da üniversiteye başlayan Thelma, bir kıza duyduğu yoğun hislerle birlikte açıklanamayan güçlerini fark eder.",
+   "cast": [
+    [
+     "eili-harboe",
+     "Eili Harboe",
+     "Thelma"
+    ],
+    [
+     "kaya-wilkins",
+     "Kaya Wilkins",
+     "Anja"
+    ],
+    [
+     "henrik-rafaelsen",
+     "Henrik Rafaelsen",
+     "Trond"
+    ],
+    [
+     "ellen-dorrit-petersen",
+     "Ellen Dorrit Petersen",
+     "Unni"
+    ]
+   ],
+   "views": 31841,
+   "comments": 29,
+   "added": 19
+  },
+  {
+   "id": "themaster",
+   "type": "film",
+   "title": "The Master",
+   "orig": "The Master",
+   "year": 2012,
+   "imdb": 7.1,
+   "genres": [
+    "Dram"
+   ],
+   "country": "ABD",
+   "duration": 138,
+   "dub": false,
+   "sub": true,
+   "desc": "Savaş sonrası yolunu kaybetmiş bir denizci, karizmatik bir hareketin liderinin yanında kendini bulmaya çalışır.",
+   "cast": [
+    [
+     "joaquin-phoenix",
+     "Joaquin Phoenix",
+     "Freddie Quell"
+    ],
+    [
+     "philip-seymour-hoffman",
+     "Philip Seymour Hoffman",
+     "Lancaster Dodd"
+    ],
+    [
+     "amy-adams",
+     "Amy Adams",
+     "Peggy Dodd"
+    ]
+   ],
+   "views": 41912,
+   "comments": 26,
+   "added": 20
+  },
+  {
+   "id": "pirates1",
+   "type": "film",
+   "title": "Karayip Korsanları: Siyah İnci",
+   "orig": "Pirates of the Caribbean: The Curse of the Black Pearl",
+   "year": 2003,
+   "imdb": 8.1,
+   "genres": [
+    "Macera",
+    "Fantastik",
+    "Aksiyon"
+   ],
+   "country": "ABD",
+   "duration": 143,
+   "dub": true,
+   "sub": true,
+   "desc": "Kaptan Jack Sparrow, kaçırılan Elizabeth’i kurtarmak için lanetli bir mürettebatın peşine düşen Will Turner’a katılır.",
+   "cast": [
+    [
+     "johnny-depp",
+     "Johnny Depp",
+     "Jack Sparrow"
+    ],
+    [
+     "orlando-bloom",
+     "Orlando Bloom",
+     "Will Turner"
+    ],
+    [
+     "keira-knightley",
+     "Keira Knightley",
+     "Elizabeth Swann"
+    ],
+    [
+     "geoffrey-rush",
+     "Geoffrey Rush",
+     "Hector Barbossa"
+    ]
+   ],
+   "views": 195095,
+   "comments": 2,
+   "added": 21
+  },
+  {
+   "id": "pirates2",
+   "type": "film",
+   "title": "Karayip Korsanları 5: Salazar",
+   "orig": "Pirates of the Caribbean: Dead Men Tell No Tales",
+   "year": 2017,
+   "imdb": 6.5,
+   "genres": [
+    "Macera",
+    "Fantastik",
+    "Komedi"
+   ],
+   "country": "ABD",
+   "duration": 129,
+   "dub": true,
+   "sub": true,
+   "desc": "Şeytan Üçgeni’nden kaçan hayalet Kaptan Salazar, tüm korsanları ve özellikle Jack Sparrow’u yok etmeye ant içmiştir.",
+   "cast": [
+    [
+     "johnny-depp",
+     "Johnny Depp",
+     "Jack Sparrow"
+    ],
+    [
+     "javier-bardem",
+     "Javier Bardem",
+     "Armando Salazar"
+    ],
+    [
+     "brenton-thwaites",
+     "Brenton Thwaites",
+     "Henry Turner"
+    ],
+    [
+     "kaya-scodelario",
+     "Kaya Scodelario",
+     "Carina Smyth"
+    ]
+   ],
+   "views": 118133,
+   "comments": 24,
+   "added": 22
+  },
+  {
+   "id": "alice",
+   "type": "film",
+   "title": "Alice Harikalar Diyarında",
+   "orig": "Alice in Wonderland",
+   "year": 2010,
+   "imdb": 6.4,
+   "genres": [
+    "Fantastik",
+    "Macera",
+    "Aile"
+   ],
+   "country": "ABD",
+   "duration": 108,
+   "dub": true,
+   "sub": true,
+   "desc": "On dokuz yaşındaki Alice, çocukken ziyaret ettiği büyülü dünyaya geri döner ve onu Kızıl Kraliçe’den kurtarması gerektiğini öğrenir.",
+   "cast": [
+    [
+     "mia-wasikowska",
+     "Mia Wasikowska",
+     "Alice Kingsleigh"
+    ],
+    [
+     "johnny-depp",
+     "Johnny Depp",
+     "Çılgın Şapkacı"
+    ],
+    [
+     "helena-bonham-carter",
+     "Helena Bonham Carter",
+     "Kızıl Kraliçe"
+    ],
+    [
+     "anne-hathaway",
+     "Anne Hathaway",
+     "Beyaz Kraliçe"
+    ]
+   ],
+   "views": 94201,
+   "comments": 22,
+   "added": 23
+  },
+  {
+   "id": "dune1",
+   "type": "film",
+   "title": "Dune: Çöl Gezegeni",
+   "orig": "Dune",
+   "year": 2021,
+   "imdb": 8,
+   "genres": [
+    "Bilim-Kurgu",
+    "Macera",
+    "Dram"
+   ],
+   "country": "ABD",
+   "duration": 155,
+   "dub": true,
+   "sub": true,
+   "desc": "Genç Paul Atreides, evrenin en değerli kaynağına ev sahipliği yapan tehlikeli Arrakis gezegenine gitmek zorunda kalır.",
+   "cast": [
+    [
+     "timothee-chalamet",
+     "Timothée Chalamet",
+     "Paul Atreides"
+    ],
+    [
+     "rebecca-ferguson",
+     "Rebecca Ferguson",
+     "Lady Jessica"
+    ],
+    [
+     "oscar-isaac",
+     "Oscar Isaac",
+     "Dük Leto Atreides"
+    ],
+    [
+     "zendaya",
+     "Zendaya",
+     "Chani"
+    ]
+   ],
+   "views": 252197,
+   "comments": 1,
+   "added": 24
   }
  ],
  "episodes": [
   {
-   "sid": "ruh-avcisi",
+   "sid": "frieren",
    "s": 1,
-   "e": 12,
+   "e": 28,
+   "h": 2
+  },
+  {
+   "sid": "dahmer",
+   "s": 1,
+   "e": 10,
    "h": 3
   },
   {
-   "sid": "ruh-avcisi",
-   "s": 1,
-   "e": 11,
-   "h": 7
-  },
-  {
-   "sid": "kod-adi-kuzgun",
-   "s": 1,
+   "sid": "you",
+   "s": 2,
    "e": 10,
-   "h": 13
+   "h": 15
   },
   {
-   "sid": "kod-adi-kuzgun",
+   "sid": "demonslayer",
+   "s": 4,
+   "e": 8,
+   "h": 35
+  },
+  {
+   "sid": "eskidefter",
    "s": 1,
-   "e": 9,
-   "h": 16
-  },
-  {
-   "sid": "gece-vardiyasi",
-   "s": 3,
-   "e": 6,
-   "h": 21
-  },
-  {
-   "sid": "mavi-yalilar",
-   "s": 3,
-   "e": 18,
-   "h": 22
-  },
-  {
-   "sid": "bozkir-yolu",
-   "s": 2,
-   "e": 13,
-   "h": 24
-  },
-  {
-   "sid": "son-sinyal",
-   "s": 2,
-   "e": 6,
-   "h": 27
-  },
-  {
-   "sid": "ates-cemberi",
-   "s": 2,
-   "e": 12,
-   "h": 32
-  },
-  {
-   "sid": "avukat-demir",
-   "s": 1,
-   "e": 16,
-   "h": 34
-  },
-  {
-   "sid": "avukat-demir",
-   "s": 1,
-   "e": 15,
-   "h": 39
-  },
-  {
-   "sid": "demir-yumruk",
-   "s": 1,
-   "e": 16,
+   "e": 8,
    "h": 40
   },
   {
-   "sid": "demir-dev",
-   "s": 3,
-   "e": 12,
-   "h": 46
-  },
-  {
-   "sid": "kayip-frekans",
-   "s": 4,
-   "e": 8,
-   "h": 47
-  },
-  {
-   "sid": "kayip-frekans",
-   "s": 4,
-   "e": 7,
-   "h": 49
-  },
-  {
-   "sid": "gizli-tanik",
+   "sid": "lastofus",
    "s": 2,
-   "e": 8,
-   "h": 50
-  },
-  {
-   "sid": "saray-gunlugu",
-   "s": 1,
-   "e": 20,
-   "h": 51
-  },
-  {
-   "sid": "yeralti-sehri",
-   "s": 3,
-   "e": 8,
-   "h": 53
-  },
-  {
-   "sid": "yeralti-sehri",
-   "s": 3,
    "e": 7,
-   "h": 56
+   "h": 41
   },
   {
-   "sid": "sahil-kasabasi",
-   "s": 1,
-   "e": 10,
-   "h": 60
-  },
-  {
-   "sid": "sahil-kasabasi",
-   "s": 1,
-   "e": 9,
+   "sid": "moneyheist",
+   "s": 3,
+   "e": 8,
    "h": 62
   },
   {
-   "sid": "karanlik-orman",
-   "s": 2,
-   "e": 8,
-   "h": 64
+   "sid": "aot",
+   "s": 4,
+   "e": 28,
+   "h": 62
   },
   {
-   "sid": "karanlik-orman",
-   "s": 2,
-   "e": 7,
-   "h": 70
-  },
-  {
-   "sid": "bulut-avcilari",
+   "sid": "nightagent",
    "s": 1,
-   "e": 6,
-   "h": 75
-  },
-  {
-   "sid": "bulut-avcilari",
-   "s": 1,
-   "e": 5,
-   "h": 79
-  },
-  {
-   "sid": "yildiz-okulu",
-   "s": 1,
-   "e": 12,
-   "h": 86
-  },
-  {
-   "sid": "kizil-hat",
-   "s": 1,
-   "e": 8,
-   "h": 93
-  },
-  {
-   "sid": "ruzgar-kilici",
-   "s": 2,
-   "e": 12,
-   "h": 95
-  },
-  {
-   "sid": "deniz-kizi-krallik",
-   "s": 1,
-   "e": 24,
-   "h": 96
-  },
-  {
-   "sid": "sis-adasi",
-   "s": 2,
    "e": 10,
-   "h": 100
+   "h": 68
   },
   {
-   "sid": "sis-adasi",
+   "sid": "jjk",
    "s": 2,
-   "e": 9,
-   "h": 103
+   "e": 23,
+   "h": 83
   },
   {
-   "sid": "kucuk-mutfak",
+   "sid": "got",
+   "s": 3,
+   "e": 10,
+   "h": 87
+  },
+  {
+   "sid": "hotd",
    "s": 2,
-   "e": 12,
+   "e": 8,
+   "h": 88
+  },
+  {
+   "sid": "dark",
+   "s": 3,
+   "e": 8,
    "h": 107
   },
   {
-   "sid": "kuzey-isiklari",
+   "sid": "billions",
    "s": 2,
-   "e": 6,
-   "h": 114
+   "e": 12,
+   "h": 111
+  },
+  {
+   "sid": "spyfamily",
+   "s": 2,
+   "e": 12,
+   "h": 116
+  },
+  {
+   "sid": "chernobyl",
+   "s": 1,
+   "e": 5,
+   "h": 129
+  },
+  {
+   "sid": "them",
+   "s": 1,
+   "e": 10,
+   "h": 147
+  },
+  {
+   "sid": "blackmirror",
+   "s": 3,
+   "e": 4,
+   "h": 156
+  },
+  {
+   "sid": "deathnote",
+   "s": 1,
+   "e": 37,
+   "h": 164
+  },
+  {
+   "sid": "crown",
+   "s": 2,
+   "e": 10,
+   "h": 180
+  },
+  {
+   "sid": "1899",
+   "s": 1,
+   "e": 8,
+   "h": 193
+  },
+  {
+   "sid": "eskidefter",
+   "s": 1,
+   "e": 7,
+   "h": 208
+  },
+  {
+   "sid": "moneyheist",
+   "s": 3,
+   "e": 7,
+   "h": 222
+  },
+  {
+   "sid": "aot",
+   "s": 4,
+   "e": 27,
+   "h": 225
+  },
+  {
+   "sid": "ahs",
+   "s": 2,
+   "e": 13,
+   "h": 229
+  },
+  {
+   "sid": "got",
+   "s": 3,
+   "e": 9,
+   "h": 248
+  },
+  {
+   "sid": "ozark",
+   "s": 2,
+   "e": 10,
+   "h": 254
+  },
+  {
+   "sid": "westworld",
+   "s": 2,
+   "e": 10,
+   "h": 267
+  },
+  {
+   "sid": "dark",
+   "s": 3,
+   "e": 7,
+   "h": 270
+  },
+  {
+   "sid": "chernobyl",
+   "s": 1,
+   "e": 4,
+   "h": 295
+  },
+  {
+   "sid": "thestand",
+   "s": 1,
+   "e": 9,
+   "h": 302
+  },
+  {
+   "sid": "presumed",
+   "s": 1,
+   "e": 8,
+   "h": 316
+  },
+  {
+   "sid": "blackmirror",
+   "s": 3,
+   "e": 3,
+   "h": 319
+  },
+  {
+   "sid": "1899",
+   "s": 1,
+   "e": 7,
+   "h": 375
+  },
+  {
+   "sid": "presumed",
+   "s": 1,
+   "e": 7,
+   "h": 490
   }
  ],
  "comments": [
@@ -2128,30 +2577,30 @@ window.RM_DATA = {
   ]
  ],
  "platforms": [
-  "Exxen",
-  "GAİN",
+  "Netflix",
   "Max",
   "Prime Video",
-  "tabii"
+  "Disney+",
+  "Apple TV+",
+  "Crunchyroll"
  ],
  "genres": [
   "Aile",
   "Aksiyon",
   "Animasyon",
-  "Belgesel",
   "Bilim-Kurgu",
   "Biyografi",
   "Dram",
   "Fantastik",
-  "Gençlik",
   "Gerilim",
   "Gizem",
   "Komedi",
   "Korku",
   "Macera",
+  "Mini Dizi",
   "Müzik",
   "Romantik",
-  "Spor",
+  "Savaş",
   "Suç",
   "Tarih",
   "Western"
@@ -2159,26 +2608,100 @@ window.RM_DATA = {
  "countries": [
   "ABD",
   "Almanya",
-  "Avustralya",
-  "Fas",
-  "Fransa",
   "Güney Kore",
   "Japonya",
-  "Kore",
-  "Nepal",
+  "Kanada",
   "Norveç",
   "Türkiye",
   "İngiltere",
-  "İspanya",
-  "İtalya"
+  "İspanya"
  ],
  "langs": [
   "Almanca",
-  "Fransızca",
   "Japonca",
-  "Korece",
-  "Norveççe",
   "Türkçe",
-  "İngilizce"
+  "İngilizce",
+  "İspanyolca"
  ]
 };
+
+/* İngilizce mod (?lang=en): başlıklar özgün adla, açıklama / rol / yorum metinleri İngilizce gösterilir */
+(function () {
+  const I = window.I18N; if (!I || I.lang !== 'en') return;
+  const D = window.RM_DATA;
+  const TITLE = {"aot": "Attack on Titan", "demonslayer": "Demon Slayer: Kimetsu no Yaiba", "jjk": "Jujutsu Kaisen", "frieren": "Frieren: Beyond Journey's End", "spyfamily": "Spy x Family", "deathnote": "Death Note", "dahmer": "Dahmer – Monster", "pirates1": "Curse of the Black Pearl", "pirates2": "Dead Men Tell No Tales"};
+  const ROLE = {"Gelin": "The Bride", "Komutan Bolton": "Commander Bolton", "Baba": "Father", "Anne": "Mother", "Dük Leto Atreides": "Duke Leto Atreides", "Çılgın Şapkacı": "Mad Hatter", "Kızıl Kraliçe": "Red Queen", "Beyaz Kraliçe": "White Queen", "I. Viserys": "Viserys I", "II. Elizabeth": "Elizabeth II", "Prens Philip": "Prince Philip", "Siyahlı Adam": "Man in Black", "Profesör": "The Professor", "Çeşitli roller": "Various roles", "Dede Hasan": "Grandpa Hasan", "Komiser Halil": "Inspector Halil", "Nermin Hanım": "Mrs. Nermin", "Samantha (ses)": "Samantha (voice)"};
+  const COMMENTS = [
+    "The new episode was simply amazing, I still can't stop thinking about the last scene.",
+    "Looks like we'll have to wait another week for the season finale.",
+    "The editing and the score are great, and so are the performances. The pace never dropped, especially in the second half; I think all the weaknesses of the first season have been fixed. The side characters' stories were tied together nicely too.",
+    "Nobody saw that twist at the end of the episode coming :)",
+    "The subtitle sync was really good this time, thanks.",
+    "I think this was the best episode of the series.",
+    "A nice adaptation for those who have read the book, too.",
+    "It's a bit slow at first but then it opens up, be patient.",
+    "When is the next episode?",
+    "The cinematography is truly cinema quality."
+  ];
+  const DESC = {
+    "dune2": "Paul Atreides unites with Chani and the Fremen on a path of revenge against those who destroyed his family.",
+    "oppenheimer": "The story of physicist J. Robert Oppenheimer, the Manhattan Project and the invention that changed the world.",
+    "romulus": "Young colonists scavenging a derelict space station come face to face with the most terrifying life form in the universe.",
+    "joker": "Awaiting trial at Arkham, Arthur Fleck finds the music that has always been inside him alongside Lee.",
+    "sonvapur": "Two old friends who meet years later on the last ferry out of Kadıköy face their past over a single night.",
+    "abigail": "A crew of criminals kidnap a powerful man’s daughter, only to learn she is no ordinary little girl.",
+    "quietplace": "The Abbott family must venture beyond their home and discover that the creatures are not the only threat.",
+    "kayipkasaba": "A young journalist who loses her way one night stumbles upon a town missing from every map — and a secret no one will discuss.",
+    "it2": "Twenty-seven years later, the Losers Club return to Derry to keep their promise and face Pennywise one last time.",
+    "split": "A man with twenty-three distinct personalities kidnaps three girls as a twenty-fourth begins to emerge.",
+    "oldboy": "Imprisoned for fifteen years without explanation, a man is released and given five days to find his captor.",
+    "killbill": "Shot on her wedding day, the Bride wakes from a coma and sets out to take revenge on those who betrayed her.",
+    "dunkirk": "Allied soldiers trapped on the beaches of Dunkirk fight to survive on land, at sea and in the air.",
+    "her": "A lonely writer develops an unlikely relationship with an operating system designed to meet his every need.",
+    "bozkir": "Sent from the city to his grandfather’s village, a stubborn boy discovers a different rhythm of life over one summer.",
+    "imitation": "Mathematician Alan Turing and his team race against time to crack the Enigma code during World War II.",
+    "moon": "Nearing the end of a three-year shift on a lunar base, astronaut Sam makes a startling discovery.",
+    "enemy": "A history teacher discovers an actor who looks exactly like him in a film he rents one evening.",
+    "elephant": "A hospital director questions a clever, manipulative patient about the disappearance of a psychiatrist.",
+    "musaranas": "When an injured neighbour enters the home of an agoraphobic woman, a dark story begins to unfold.",
+    "eye": "After a corneal transplant, a young violinist begins to see things no one else can.",
+    "thelma": "A university student in Oslo begins to experience inexplicable powers as she falls for a classmate.",
+    "themaster": "A lost Navy veteran falls under the spell of the charismatic leader of a new movement.",
+    "pirates1": "Captain Jack Sparrow joins Will Turner to rescue Elizabeth from a crew of cursed pirates.",
+    "pirates2": "Captain Salazar escapes the Devil’s Triangle, determined to kill every pirate at sea — Jack Sparrow first.",
+    "alice": "Nineteen-year-old Alice returns to the magical world of her childhood and learns she must end the Red Queen’s reign.",
+    "dune1": "Young Paul Atreides must travel to Arrakis, the most dangerous planet in the universe, home of its most precious resource.",
+    "dahmer": "The story of Jeffrey Dahmer’s crimes, told through the eyes of his victims and the warnings police ignored for years.",
+    "you": "An obsessive bookstore manager uses social media and dangerous methods to insert himself into a woman’s life.",
+    "lastofus": "Twenty years after modern civilization collapsed, Joel is hired to smuggle Ellie out of a quarantine zone.",
+    "eskidefter": "Taking over her late father’s bookshop in İzmir, Ela uncovers her family’s hidden past in the pages of an old notebook.",
+    "moneyheist": "A mysterious man known as the Professor recruits eight people to carry out the perfect heist on the Royal Mint of Spain.",
+    "nightagent": "An FBI agent manning an emergency line in the White House basement is plunged into a conspiracy after one late-night call.",
+    "got": "Noble families wage war for the Iron Throne while an ancient enemy returns beyond the Wall.",
+    "hotd": "House Targaryen is torn apart by a succession dispute that leads to the Dance of the Dragons.",
+    "dark": "The disappearance of two children in a small German town exposes the secrets of four families across three generations.",
+    "billions": "A ruthless U.S. attorney and a billionaire hedge fund king wage a high-stakes battle of power and loyalty.",
+    "chernobyl": "The true story of the 1986 nuclear disaster and the people who sacrificed everything to save Europe.",
+    "blackmirror": "An anthology series exploring the dark side of technology and its effect on human nature.",
+    "them": "A Black family moving to an all-white Los Angeles neighbourhood in the 1950s is terrorised by neighbours and dark forces.",
+    "crown": "The political rivalries and private life of the royal family during the reign of Queen Elizabeth II.",
+    "1899": "An immigrant ship bound for New York encounters another vessel lost at sea for four months.",
+    "ahs": "A horror anthology where every season tells a new story in a new setting.",
+    "ozark": "A financial adviser drags his family to the Ozarks after a money-laundering scheme goes wrong.",
+    "westworld": "In a Wild West theme park populated by android hosts, the machines begin to question their reality.",
+    "thestand": "Survivors of a deadly plague are drawn into an epic battle between good and evil.",
+    "presumed": "A prosecutor fights to keep his family and career after being charged with the murder of a colleague.",
+    "aot": "In a world where humanity hides behind enormous walls from giant Titans, young Eren Yeager vows to fight back after the day he loses his mother.",
+    "demonslayer": "After his family is slaughtered by demons, Tanjiro becomes a demon slayer to turn his sister Nezuko, who has become a demon, back into a human.",
+    "jjk": "After swallowing a cursed finger, high schooler Yuji Itadori shares his body with a powerful curse and joins a school of jujutsu sorcerers.",
+    "frieren": "Frieren, the elf mage of the party that defeated the Demon King, sets out on a new journey to understand people after her companions are gone.",
+    "spyfamily": "A spy, an assassin and a little girl who can read minds form a fake family — each keeping their own secret.",
+    "deathnote": "High schooler Light Yagami finds a notebook that kills anyone whose name is written in it and sets out to rid the world of criminals — with genius detective L on his trail."
+  };
+  D.series.concat(D.movies).forEach(x => {
+    x.titleTr = x.title; x.title = TITLE[x.id] || x.orig;
+    if (DESC[x.id]) x.desc = DESC[x.id];
+    x.cast.forEach(c => { if (ROLE[c[2]]) c[2] = ROLE[c[2]]; });
+  });
+  D.comments.forEach((c, i) => { if (COMMENTS[i]) c[1] = COMMENTS[i]; });
+})();

@@ -440,3 +440,10 @@ h1,h2,h3,h4,p{margin:0}
   .mv-grid{grid-template-columns:repeat(2,1fr)}
   .today{grid-template-columns:1fr 1fr;padding:0 0 24px}
 }
+
+/* Dil seçici (TR / EN) */
+.foot-r{display:flex;align-items:center;gap:16px}
+.langsw{display:inline-flex;border:1px solid #2a2b2f;border-radius:4px;overflow:hidden}
+.langsw button{background:transparent;color:#9a9ca3;border:0;padding:5px 10px;font:700 12px/1 inherit;cursor:pointer;letter-spacing:.5px}
+.langsw button.on{background:var(--red);color:#fff}
+.langsw button:not(.on):hover{color:#fff}

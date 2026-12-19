@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="screenshots/tr/home.jpg" alt="RandoMovie HTML Template" width="100%">
+<img src="screenshots/en/home.jpg" alt="RandoMovie HTML Template" width="100%">
 
 # RandoMovie — HTML Template
 
@@ -23,11 +23,11 @@ A responsive interface template for a movie, series and anime platform with a da
 
 > [!IMPORTANT]
 > **This project is an interface template, not an application.**
-> It has no backend, database, user accounts or real video streaming. All content is fictional sample data and interactions are simulated in the browser only to demonstrate the UI. The player area is a placeholder. It is meant to be used as a starting point for your own project.
+> It has no backend, database, user accounts or real video streaming. All content is sample data and interactions are simulated in the browser only to demonstrate the UI. The player area is a placeholder. It is meant to be used as a starting point for your own project.
 
 ## About
 
-The template provides a modern streaming layout — top navigation, red announcement strip, wide search box with a type selector, numbered 01–10 "most watched" rows, latest episodes with platform tabs and poster grids — as static pages that work on desktop and mobile. The UI language is Turkish.
+The template provides a modern streaming layout — top navigation, red announcement strip, wide search box with a type selector, numbered 01–10 "most watched" rows, latest episodes with platform tabs and poster grids — as static pages that work on desktop and mobile. The interface is bilingual: Turkish (default) and English.
 
 What's included:
 
@@ -36,7 +36,8 @@ What's included:
 - Working filters: country, category, year range, IMDb rating, language; sorting and pagination
 - Live search suggestions (keyboard navigation), tabs, season selection, follow / watched markers
 - Desktop, tablet and mobile layouts (bottom navigation bar on mobile)
-- Fictional content and fully original, generated sample images
+- Sample movie, series and anime data showing how the interface works
+- Two languages: Turkish (default) and English — TR / EN switch in the footer or the `?lang=en` parameter
 
 What's not included:
 
@@ -49,14 +50,14 @@ What's not included:
 
 | Series detail | Episode page |
 |:---:|:---:|
-| ![Series detail](screenshots/tr/series.jpg) | ![Episode page](screenshots/tr/episode.jpg) |
+| ![Series detail](screenshots/en/series.jpg) | ![Episode page](screenshots/en/episode.jpg) |
 | **Movie page** | **Series archive** |
-| ![Movie page](screenshots/tr/film.jpg) | ![Series archive](screenshots/tr/archive.jpg) |
+| ![Movie page](screenshots/en/film.jpg) | ![Series archive](screenshots/en/archive.jpg) |
 | **Trends** | **Sign in** |
-| ![Trends](screenshots/tr/trends.jpg) | ![Sign in](screenshots/tr/signin.jpg) |
+| ![Trends](screenshots/en/trends.jpg) | ![Sign in](screenshots/en/signin.jpg) |
 
 <div align="center">
-<img src="screenshots/tr/mobile.jpg" alt="Mobile view" width="720">
+<img src="screenshots/en/mobile.jpg" alt="Mobile view" width="720">
 </div>
 
 ## Pages
@@ -97,6 +98,7 @@ Because the project uses relative paths, it can be published on GitHub Pages or 
 | Colors and sizes | variables at the top of `css/style.css` (`--red`, `--surface`, `--card`, `--shell`) |
 | Menu items | `js/app.js` → `header()` and `mobileNav()` |
 | Page rendering and page-specific behavior | `js/app.js` → `R.<page>` |
+| Translations | `js/lang-en.js` (exact strings + pattern rules), English titles / descriptions at the end of `js/data.js`; add a `lang-xx.js` with the same structure for a new language |
 
 To turn it into a real product, replace the sample data with an API, browser storage with a backend, and the `.player` area with a `<video>` element or a licensed player.
 
@@ -108,4 +110,4 @@ The code is distributed under the [MIT license](LICENSE).
 
 ## Disclaimer
 
-This template is for educational and portfolio purposes. All titles and images are fictional; any resemblance to real productions is coincidental. If you use it in your own project, only use content you have the rights to publish.
+This template is for educational and portfolio purposes. The posters, images and titles used as samples belong to their respective owners. If you use the template in your own project, replace these images with your own content and only use content you have the rights to publish.
