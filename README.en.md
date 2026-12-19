@@ -13,7 +13,7 @@ A responsive interface template for a movie, series and anime platform with a da
 ![No dependencies](https://img.shields.io/badge/dependencies-none-111111?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-111111?style=flat-square)
 
-**[Live preview](https://canmedet.github.io/ddizipallorrandomoivee/)**
+**[Live preview](https://canmedet.github.io/ddizipallorrandomoviee/)**
 
 [Türkçe](README.md) · **English**
 
@@ -81,8 +81,8 @@ What's not included:
 No installation needed; open `index.html` directly in a browser.
 
 ```bash
-git clone https://github.com/canmedet/ddizipallorrandomoivee.git
-cd ddizipallorrandomoivee
+git clone https://github.com/canmedet/ddizipallorrandomoviee.git
+cd ddizipallorrandomoviee
 python -m http.server 8080
 ```
 

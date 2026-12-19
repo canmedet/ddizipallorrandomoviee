@@ -13,7 +13,7 @@ Kırmızı vurgulu, koyu temalı ve ortalanmış kutu düzenine sahip bir film, 
 ![Bağımlılık yok](https://img.shields.io/badge/ba%C4%9F%C4%B1ml%C4%B1l%C4%B1k-yok-111111?style=flat-square)
 ![Lisans](https://img.shields.io/badge/lisans-MIT-111111?style=flat-square)
 
-**[Canlı önizleme](https://canmedet.github.io/ddizipallorrandomoivee/)**
+**[Canlı önizleme](https://canmedet.github.io/ddizipallorrandomoviee/)**
 
 **Türkçe** · [English](README.en.md)
 
@@ -93,8 +93,8 @@ Sayfalarda kullanılan bileşenler `css/style.css` ve `js/app.js` içinde ortak 
 Kurulum gerektirmez; `index.html` dosyası doğrudan tarayıcıda açılabilir.
 
 ```bash
-git clone https://github.com/canmedet/ddizipallorrandomoivee.git
-cd ddizipallorrandomoivee
+git clone https://github.com/canmedet/ddizipallorrandomoviee.git
+cd ddizipallorrandomoviee
 ```
 
 Yerel sunucu ile çalıştırmak için:
@@ -124,7 +124,7 @@ Gerçek bir ürüne dönüştürmek için örnek verinin bir API ile, tarayıcı
 ## Proje yapısı
 
 ```
-ddizipallorrandomoivee/
+ddizipallorrandomoviee/
 ├── *.html                 Şablon sayfaları (her biri <body data-page="...">)
 ├── css/style.css          Tasarım değişkenleri, bileşenler, responsive kurallar
 ├── js/
